@@ -1,0 +1,101 @@
+sn,state,district,hmis_srb_2014_15,hmis_srb_2015_16,hmis_srb_2016_17
+1,Gujarat,Surat,879,886,872
+2,Gujarat,Mahesana,900,919,910
+3,Gujarat,Gandhinagar,885,883,902
+4,Gujarat,Ahmadabad,873,903,915
+5,Gujarat,Rajkot,886,906,872
+6,Haryana,Mahendragarh,791,809,859
+7,Haryana,Jhajjar,838,872,897
+8,Haryana,Rewari,803,845,851
+9,Haryana,Sonipat,864,869,898
+10,Haryana,Ambala,870,877,915
+11,Haryana,Kurukshetra,843,864,881
+12,Haryana,Rohtak,915,881,893
+13,Haryana,Karnal,758,883,854
+14,Haryana,Yamunanagar,887,896,912
+15,Haryana,Kaithal,887,868,899
+16,Haryana,Bhiwani,822,859,860
+17,Haryana,Panipat,901,898,941
+18,Himachal Pradesh,Una,857,904,931
+19,Jammu & Kashmir,Jammu,911,886,908
+20,Jammu & Kashmir,Pulwama,983,949,1018
+21,Jammu & Kashmir,Kathua,862,873,852
+22,Jammu & Kashmir,Badgam,972,988,968
+23,Jammu & Kashmir,Anantnag,985,1000,976
+24,Madhya Pradesh,Morena,904,909,926
+25,Madhya Pradesh,Gwalior,888,918,906
+26,Madhya Pradesh,Bhind,919,898,929
+27,Madhya Pradesh,Datia,887,880,895
+28,Maharashtra,Bid,913,898,925
+29,Maharashtra,Jalgaon,864,898,901
+30,Maharashtra,Ahmadnagar,904,906,895
+31,Maharashtra,Buldana,934,954,913
+32,Maharashtra,Aurangabad,917,929,927
+33,Maharashtra,Washim,974,903,910
+34,Maharashtra,Kolhapur,889,903,881
+35,Maharashtra,Osmanabad,883,909,912
+36,Maharashtra,Sangli,885,889,893
+37,Maharashtra,Jalna,901,887,900
+38,Delhi,South West,878,881,875
+39,Delhi,North West,898,899,911
+40,Delhi,East,888,918,900
+41,Delhi,West,868,881,915
+42,Delhi,North,913,904,930
+43,Punjab,Tarn Taran,874,880,889
+44,Punjab,Gurdaspur,879,866,881
+45,Punjab,Amritsar,897,909,892
+46,Punjab,Muktsar,899,896,889
+47,Punjab,Mansa,857,925,894
+48,Punjab,Patiala,847,866,890
+49,Punjab,Sangrur,864,848,879
+50,Punjab,Sahibzada Ajit Singh Nagar,955,936,910
+51,Punjab,Fatehgarh,873,889,928
+52,Punjab,Barnala,855,836,893
+53,Punjab,Firozpur,876,859,871
+54,Rajasthan,Jhunjhunun,893,903,952
+55,Rajasthan,Sikar,939,923,963
+56,Rajasthan,Karauli,942,927,914
+57,Rajasthan,Ganganagar,918,934,952
+58,Rajasthan,Dhaulpur,930,924,945
+59,Rajasthan,Jaipur,912,904,928
+60,Rajasthan,Dausa,930,921,932
+61,Rajasthan,Alwar,915,912,931
+62,Rajasthan,Bharatpur,933,922,914
+63,Rajasthan,Sawai,947,913,908
+64,Uttar Pradesh,Baghpat,919,903,882
+65,Uttar Pradesh,Gautam Buddha Nagar,844,873,875
+66,Uttar Pradesh,Ghaziabad,899,977,908
+67,Uttar Pradesh,Meerut,866,878,884
+68,Uttar Pradesh,Bulandshahr,866,864,902
+69,Uttar Pradesh,Agra,876,842,905
+70,Uttar Pradesh,Muzaffarnagar,884,909,931
+71,Uttar Pradesh,Mahamaya,867,884,885
+72,Uttar Pradesh,Jhansi,860,900,925
+73,Uttar Pradesh,Mathura,900,913,876
+74,Uttarakhand,Pithoragarh,881,901,873
+75,Uttarakhand,Champawat,887,959,973
+76,Andaman & Nicobar,Nicobars,985,948,839
+77,Andhra Pradesh,Y.S.R.,944,900,974
+78,Arunachal Pradesh,Dibang Valley,1073,761,1176
+79,Assam,Kamrup Metropolitan,942,969,950
+80,Bihar,Vaishali,915,887,879
+81,Chandigarh,Chandigarh,874,906,921
+82,Chhattisgarh,Raigarh,926,928,934
+83,DNH & DD,Dadra & Nagar Haveli,942,951,934
+84,Daman & Diu,Daman,918,919,946
+85,Goa,North Goa,916,910,951
+86,Jharkhand,Dhanbad,861,890,914
+87,Karnataka,Bijapur,948,941,968
+88,Kerala,Thrissur,959,965,942
+89,Tripura,South Tripura,953,915,978
+90,Manipur,Senapati,991,974,980
+91,Meghalaya,Ribhoi,949,975,940
+92,Mizoram,Saiha,915,1022,898
+93,Nagaland,Longleng,954,984,942
+94,Odisha,Nayagarh,845,883,860
+95,Puducherry,Yanam,1107,981,976
+96,Sikkim,North District,831,1009,1011
+97,Tamil Nadu,Cuddalore,856,937,931
+98,Telangana,Hyderabad,946,938,967
+99,Lakshadweep,Lakshadweep,1000,832,955
+100,West Bengal,Kolkata,922,929,939

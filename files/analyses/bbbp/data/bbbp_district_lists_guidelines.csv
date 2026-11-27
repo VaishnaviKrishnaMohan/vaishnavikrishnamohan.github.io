@@ -1,0 +1,639 @@
+list,sn,district,csr_2001,csr_2011,page,state,state_source
+A1_161_multisectoral_2015_16,1,Surat,859,835,20,Gujarat,explicit
+A1_161_multisectoral_2015_16,2,Mehsana,801,842,20,Gujarat,manual
+A1_161_multisectoral_2015_16,3,Gandhinagar,816,847,20,Gujarat,crs
+A1_161_multisectoral_2015_16,4,Ahmedabad,835,857,20,Gujarat,crs
+A1_161_multisectoral_2015_16,5,Rajkot,854,862,20,Gujarat,crs
+A1_161_multisectoral_2015_16,6,Anand,849,884,20,Gujarat,crs
+A1_161_multisectoral_2015_16,7,Amreli,892,886,20,Gujarat,crs
+A1_161_multisectoral_2015_16,8,Patan,865,890,20,Gujarat,crs
+A1_161_multisectoral_2015_16,9,Bhavnagar,881,891,20,Gujarat,crs
+A1_161_multisectoral_2015_16,10,Mahendragarh,818,775,20,Haryana,explicit
+A1_161_multisectoral_2015_16,11,Jhajjar,801,782,20,Haryana,crs
+A1_161_multisectoral_2015_16,12,Rewari,811,787,20,Haryana,crs
+A1_161_multisectoral_2015_16,13,Sonipat,788,798,20,Haryana,crs
+A1_161_multisectoral_2015_16,14,Ambala,782,810,20,Haryana,crs
+A1_161_multisectoral_2015_16,15,Kurukshetra,771,818,20,Haryana,crs
+A1_161_multisectoral_2015_16,16,Rohtak,799,820,20,Haryana,crs
+A1_161_multisectoral_2015_16,17,Karnal,809,824,20,Haryana,crs
+A1_161_multisectoral_2015_16,18,Yamunanagar,806,826,20,Haryana,crs
+A1_161_multisectoral_2015_16,19,Kaithal,791,828,20,Haryana,crs
+A1_161_multisectoral_2015_16,20,Bhiwani,841,832,20,Haryana,crs
+A1_161_multisectoral_2015_16,21,Panipat,809,837,20,Haryana,crs
+A1_161_multisectoral_2015_16,22,Gurgaon,807,830,20,Haryana,crs
+A1_161_multisectoral_2015_16,23,Jind,818,838,20,Haryana,crs
+A1_161_multisectoral_2015_16,24,Faridabad,847,843,20,Haryana,crs
+A1_161_multisectoral_2015_16,25,Hisar,832,851,20,Haryana,crs
+A1_161_multisectoral_2015_16,26,Fatehabad,828,854,20,Haryana,crs
+A1_161_multisectoral_2015_16,27,Sirsa,817,862,20,Haryana,crs
+A1_161_multisectoral_2015_16,28,Panchkula,829,863,20,Haryana,crs
+A1_161_multisectoral_2015_16,29,Palwal,854,866,20,Haryana,crs
+A1_161_multisectoral_2015_16,30,Una,837,875,20,Himachal Pradesh,explicit
+A1_161_multisectoral_2015_16,31,Kangra,836,876,20,Himachal Pradesh,crs
+A1_161_multisectoral_2015_16,32,Hamirpur,850,887,20,Himachal Pradesh,crs
+A1_161_multisectoral_2015_16,33,Jammu,819,795,20,Jammu & Kashmir,explicit
+A1_161_multisectoral_2015_16,34,Pulwama,1046,829,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,35,Kathua,847,831,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,36,Budgam,963,832,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,37,Anantnag,977,841,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,38,Samba,798,779,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,39,Baramulla,961,863,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,40,Ganderbal,1014,863,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,41,Rajouri,905,865,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,42,Srinagar,983,865,20,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,43,Shupiyan,1011,878,20,Jammu & Kashmir,fill
+A1_161_multisectoral_2015_16,44,Kupwara,1021,879,21,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,45,Kulgam,1003,885,21,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,46,Udhampur,912,886,21,Jammu & Kashmir,crs
+A1_161_multisectoral_2015_16,47,Bandipore,967,892,21,Jammu & Kashmir,fill
+A1_161_multisectoral_2015_16,48,Morena,837,829,21,Madhya Pradesh,explicit
+A1_161_multisectoral_2015_16,49,Gwalior,853,840,21,Madhya Pradesh,crs
+A1_161_multisectoral_2015_16,50,Bhind,832,843,21,Madhya Pradesh,crs
+A1_161_multisectoral_2015_16,51,Datia,874,856,21,Madhya Pradesh,crs
+A1_161_multisectoral_2015_16,52,Rewa,926,885,21,Madhya Pradesh,crs
+A1_161_multisectoral_2015_16,53,Tikamgarh,916,892,21,Madhya Pradesh,crs
+A1_161_multisectoral_2015_16,54,Bid,894,807,21,Maharashtra,explicit
+A1_161_multisectoral_2015_16,55,Jalgaon,880,842,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,56,Ahmadnagar,884,852,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,57,Buldana,908,855,21,Maharashtra,fill
+A1_161_multisectoral_2015_16,58,Aurangabad,890,858,21,Bihar,crs
+A1_161_multisectoral_2015_16,59,Washim,918,863,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,60,Kolhapur,839,863,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,61,Osmanabad,894,867,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,62,Sangli,851,867,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,63,Jalna,903,870,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,64,Hingoli,927,882,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,65,Solapur,895,883,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,66,Pune,902,883,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,67,Parbhani,923,884,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,68,Nashik,920,890,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,69,Latur,918,889,21,Maharashtra,crs
+A1_161_multisectoral_2015_16,70,South West,846,845,21,Delhi,manual
+A1_161_multisectoral_2015_16,71,North West,857,865,21,Sikkim,crs
+A1_161_multisectoral_2015_16,72,East,865,871,21,Sikkim,crs
+A1_161_multisectoral_2015_16,73,West,859,872,21,Sikkim,crs
+A1_161_multisectoral_2015_16,74,North,886,873,21,Sikkim,crs
+A1_161_multisectoral_2015_16,75,North East,875,880,21,Sikkim,crs
+A1_161_multisectoral_2015_16,76,South,888,885,21,Sikkim,crs
+A1_161_multisectoral_2015_16,77,Tarn Taran,784,820,21,Punjab,explicit
+A1_161_multisectoral_2015_16,78,Gurdaspur,789,821,21,Punjab,crs
+A1_161_multisectoral_2015_16,79,Amritsar,792,826,21,Punjab,crs
+A1_161_multisectoral_2015_16,80,Muktsar,811,831,21,Punjab,crs
+A1_161_multisectoral_2015_16,81,Mansa,782,836,21,Punjab,crs
+A1_161_multisectoral_2015_16,82,Patiala,776,837,21,Punjab,crs
+A1_161_multisectoral_2015_16,83,Sangrur,784,840,21,Punjab,crs
+A1_161_multisectoral_2015_16,84,Sahibzada Ajit Singh Nagar,785,841,21,Punjab,fill
+A1_161_multisectoral_2015_16,85,Fatehgarh Sahib,766,842,21,Punjab,crs
+A1_161_multisectoral_2015_16,86,Barnala,792,843,21,Punjab,crs
+A1_161_multisectoral_2015_16,87,Firozpur,822,847,21,Punjab,fill
+A1_161_multisectoral_2015_16,88,Faridkot,812,851,21,Punjab,crs
+A1_161_multisectoral_2015_16,89,Bathinda,785,854,21,Punjab,crs
+A1_161_multisectoral_2015_16,90,Ludhiana,817,860,21,Punjab,crs
+A1_161_multisectoral_2015_16,91,Moga,818,860,21,Punjab,crs
+A1_161_multisectoral_2015_16,92,Rupnagar,799,863,21,Punjab,crs
+A1_161_multisectoral_2015_16,93,Hoshiarpur,812,865,22,Punjab,crs
+A1_161_multisectoral_2015_16,94,Kapurthala,785,871,22,Punjab,crs
+A1_161_multisectoral_2015_16,95,Jalandhar,806,874,22,Punjab,crs
+A1_161_multisectoral_2015_16,96,Shahid Bhagat Singh Nagar,808,885,22,Punjab,fill
+A1_161_multisectoral_2015_16,97,Jhunjhunun,863,837,22,Rajasthan,explicit
+A1_161_multisectoral_2015_16,98,Sikar,885,848,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,99,Karauli,873,852,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,100,Ganganagar,850,854,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,101,Dhaulpur,860,857,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,102,Jaipur,899,861,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,103,Dausa,906,865,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,104,Alwar,887,865,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,105,Bharatpur,879,869,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,106,Sawai Madhopur,902,871,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,107,Jaisalmer,869,874,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,108,Hanumangarh,872,878,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,109,Jodhpur,920,891,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,110,Tonk,927,892,22,Rajasthan,crs
+A1_161_multisectoral_2015_16,111,Baghpat,850,841,22,Uttar Pradesh,explicit
+A1_161_multisectoral_2015_16,112,Gautam Buddha Nagar,854,843,22,Uttar Pradesh,fill
+A1_161_multisectoral_2015_16,113,Ghaziabad,854,850,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,114,Meerut,857,852,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,115,Bulandshahr,867,854,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,116,Agra,866,861,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,117,Muzaffarnagar,859,863,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,118,Mahamaya Nagar (Hathras),886,865,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,119,Jhansi,886,866,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,120,Mathura,872,870,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,121,Etawah,895,875,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,122,Aligarh,886,877,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,123,Etah,880,879,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,124,Firozabad,887,881,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,125,Jalaun,889,881,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,126,Bijnor,905,883,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,127,Mainpuri,892,884,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,128,Hamirpur,904,886,22,Himachal Pradesh,crs
+A1_161_multisectoral_2015_16,129,Saharanpur,872,887,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,130,Farrukhabad,897,889,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,131,Mahoba,900,892,22,Uttar Pradesh,crs
+A1_161_multisectoral_2015_16,132,Pithoragarh,902,816,22,Uttarakhand,explicit
+A1_161_multisectoral_2015_16,133,Champawat,934,873,22,Uttarakhand,crs
+A1_161_multisectoral_2015_16,134,Hardwar,862,877,22,Uttarakhand,fill
+A1_161_multisectoral_2015_16,135,Dehradun,894,889,22,Uttarakhand,crs
+A1_161_multisectoral_2015_16,136,Chamoli,935,889,22,Uttarakhand,crs
+A1_161_multisectoral_2015_16,137,Andaman& Nicobar Nicobars,937,945,22,Andaman & Nicobar,explicit
+A1_161_multisectoral_2015_16,138,Y.S.R. Kadapa,951,918,22,Andhra Pradesh,explicit
+A1_161_multisectoral_2015_16,139,Dibang Valley,874,889,22,Arunachal Pradesh,explicit
+A1_161_multisectoral_2015_16,140,Kamrup Assam Metropolitan,943,946,23,Assam,crs
+A1_161_multisectoral_2015_16,141,Vaishali,937,904,23,Bihar,explicit
+A1_161_multisectoral_2015_16,142,Chandigarh,845,880,23,Chandigarh,explicit
+A1_161_multisectoral_2015_16,143,Raigarh,964,947,23,Chhattisgarh,explicit
+A1_161_multisectoral_2015_16,144,Dadra & Nagar Haveli,979,926,23,DNH & DD,manual
+A1_161_multisectoral_2015_16,145,Daman,907,897,23,Daman & Diu,explicit
+A1_161_multisectoral_2015_16,146,North Goa,938,939,23,Goa,explicit
+A1_161_multisectoral_2015_16,147,Dhanbad,951,916,23,Jharkhand,explicit
+A1_161_multisectoral_2015_16,148,Bijapur (Vijayapur),928,931,23,Karnataka,explicit
+A1_161_multisectoral_2015_16,149,Thrissur,958,950,23,Kerala,explicit
+A1_161_multisectoral_2015_16,150,Lakshadweep,959,911,23,Lakshadweep,explicit
+A1_161_multisectoral_2015_16,151,Senapati,962,893,23,Manipur,explicit
+A1_161_multisectoral_2015_16,152,Ribhoi,972,953,23,Meghalaya,explicit
+A1_161_multisectoral_2015_16,153,Saiha,950,932,23,Mizoram,explicit
+A1_161_multisectoral_2015_16,154,Longleng,964,885,23,Nagaland,explicit
+A1_161_multisectoral_2015_16,155,Nayagarh,904,855,23,Odisha,explicit
+A1_161_multisectoral_2015_16,156,Yanam,964,921,23,Puducherry,explicit
+A1_161_multisectoral_2015_16,157,North,995,929,23,Sikkim,explicit
+A1_161_multisectoral_2015_16,158,Cuddalore,957,896,23,Tamil Nadu,explicit
+A1_161_multisectoral_2015_16,159,Telengana Hyderabad,943,914,23,Andhra Pradesh,crs
+A1_161_multisectoral_2015_16,160,South Tripura,961,951,23,Tripura,explicit
+A1_161_multisectoral_2015_16,161,Kolkata,927,933,23,West Bengal,explicit
+A2_244_multisectoral_2018,1,Anantapur (Anantapuramu),958,927,24,Andhra Pradesh,manual
+A2_244_multisectoral_2018,2,Chittoor,955,931,24,Andhra Pradesh,crs
+A2_244_multisectoral_2018,3,Prakasam,955,932,24,Andhra Pradesh,fill
+A2_244_multisectoral_2018,4,Krishna,963,935,24,Andhra Pradesh,crs
+A2_244_multisectoral_2018,5,Kurnool,958,938,24,Andhra Pradesh,crs
+A2_244_multisectoral_2018,6,Sri Potti Sriramulu Nellore,954,939,24,Andhra Pradesh,crs
+A2_244_multisectoral_2018,7,Guntur,959,945,24,Andhra Pradesh,crs
+A2_244_multisectoral_2018,8,Siang,950,941,24,Arunachal Pradesh,crs
+A2_244_multisectoral_2018,9,Upper Siang,1010,946,24,Arunachal Pradesh,crs
+A2_244_multisectoral_2018,10,Lower Dibang Valley,955,948,24,Arunachal Pradesh,crs
+A2_244_multisectoral_2018,11,Kurung Kumey,1049,983,24,Arunachal Pradesh,crs
+A2_244_multisectoral_2018,12,East Kameng,1035,1001,24,Arunachal Pradesh,crs
+A2_244_multisectoral_2018,13,Patna,923,909,24,Bihar,explicit
+A2_244_multisectoral_2018,14,Muzaffarpur,928,915,24,Bihar,crs
+A2_244_multisectoral_2018,15,Bhojpur,940,918,24,Bihar,crs
+A2_244_multisectoral_2018,16,Begusarai,946,919,24,Bihar,crs
+A2_244_multisectoral_2018,17,Lakhisarai,951,920,24,Bihar,crs
+A2_244_multisectoral_2018,18,Samastipur,938,923,24,Bihar,crs
+A2_244_multisectoral_2018,19,Saran,949,926,24,Bihar,crs
+A2_244_multisectoral_2018,20,Khagaria,932,926,24,Bihar,crs
+A2_244_multisectoral_2018,21,Rohtas,951,931,24,Bihar,crs
+A2_244_multisectoral_2018,22,Nalanda,942,931,24,Bihar,crs
+A2_244_multisectoral_2018,23,Purba Champaran,937,933,24,Bihar,crs
+A2_244_multisectoral_2018,24,Madhubani,939,936,24,Bihar,crs
+A2_244_multisectoral_2018,25,Bhagalpur,966,938,24,Bihar,crs
+A2_244_multisectoral_2018,26,Sheikhpura,955,940,24,Bihar,crs
+A2_244_multisectoral_2018,27,Banka,965,943,24,Bihar,crs
+A2_244_multisectoral_2018,28,Nawada,978,945,24,Bihar,crs
+A2_244_multisectoral_2018,29,Bijapur,1000,978,24,Chhattisgarh,explicit
+A2_244_multisectoral_2018,30,Diu,960,929,24,Daman & Diu,explicit
+A2_244_multisectoral_2018,31,Surendranagar,886,896,24,Gujarat,explicit
+A2_244_multisectoral_2018,32,Kheda,876,896,24,Gujarat,crs
+A2_244_multisectoral_2018,33,Vadodara,886,897,24,Gujarat,crs
+A2_244_multisectoral_2018,34,Banaskantha,907,898,25,Gujarat,crs
+A2_244_multisectoral_2018,35,Porbandar,898,903,25,Gujarat,crs
+A2_244_multisectoral_2018,36,Sabar Kantha,879,903,25,Gujarat,crs
+A2_244_multisectoral_2018,37,Jamnagar,898,904,25,Gujarat,crs
+A2_244_multisectoral_2018,38,Junagadh,903,907,25,Gujarat,crs
+A2_244_multisectoral_2018,39,Kachchh (Kutch),922,921,25,Gujarat,crs
+A2_244_multisectoral_2018,40,Valsad,933,925,25,Gujarat,crs
+A2_244_multisectoral_2018,41,Panch Mahals,935,932,25,Gujarat,crs
+A2_244_multisectoral_2018,42,Narmada,945,941,25,Gujarat,crs
+A2_244_multisectoral_2018,43,Dohad,967,948,25,Gujarat,crs
+A2_244_multisectoral_2018,44,Mewat (Nuh),894,906,25,Haryana,explicit
+A2_244_multisectoral_2018,45,Solan,900,899,25,Himachal Pradesh,crs
+A2_244_multisectoral_2018,46,Bilaspur,882,900,25,Chhatisgarh,crs
+A2_244_multisectoral_2018,47,Mandi,918,916,25,Himachal Pradesh,crs
+A2_244_multisectoral_2018,48,Shimla,929,925,25,Himachal Pradesh,crs
+A2_244_multisectoral_2018,49,Sirmaur,934,928,25,Himachal Pradesh,crs
+A2_244_multisectoral_2018,50,Poonch,959,893,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,51,Reasi,952,919,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,52,Kishtwar,977,924,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,53,Ramban,968,925,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,54,Doda,959,933,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,55,Leh (Ladakh),955,946,25,Jammu & Kashmir,crs
+A2_244_multisectoral_2018,56,Hazaribagh,972,933,25,Jharkhand,explicit
+A2_244_multisectoral_2018,57,Giridih,977,942,25,Jharkhand,crs
+A2_244_multisectoral_2018,58,Bokaro,950,923,25,Jharkhand,crs
+A2_244_multisectoral_2018,59,Kodarma,976,949,25,Jharkhand,crs
+A2_244_multisectoral_2018,60,Ramgarh,953,927,25,Jharkhand,crs
+A2_244_multisectoral_2018,61,Ranchi,960,938,25,Jharkhand,crs
+A2_244_multisectoral_2018,62,Purbi Singhbhum,941,923,25,Jharkhand,fill
+A2_244_multisectoral_2018,63,Palamu,963,945,25,Jharkhand,crs
+A2_244_multisectoral_2018,64,Saraikela-Kharsawan,954,943,25,Jharkhand,crs
+A2_244_multisectoral_2018,65,Deoghar,973,950,25,Jharkhand,crs
+A2_244_multisectoral_2018,66,Jamtara,977,954,25,Jharkhand,crs
+A2_244_multisectoral_2018,67,Bagalkot,940,935,25,Karnataka,explicit
+A2_244_multisectoral_2018,68,Haveri,957,946,25,Karnataka,crs
+A2_244_multisectoral_2018,69,Gadag,952,947,25,Karnataka,crs
+A2_244_multisectoral_2018,70,Dakshina Kannada,952,947,25,Karnataka,crs
+A2_244_multisectoral_2018,71,Shivpuri,907,893,25,Madhya Pradesh,crs
+A2_244_multisectoral_2018,72,Sheopur,929,897,25,Madhya Pradesh,crs
+A2_244_multisectoral_2018,73,Chhatarpur,917,900,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,74,Indore,908,901,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,75,Satna,931,910,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,76,Guna,930,910,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,77,Narsimhapur,917,911,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,78,Sehore,927,912,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,79,Sidhi,952,914,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,80,Panna,932,914,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,81,Dewas,930,918,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,82,Hoshangabad,927,919,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,83,Rajgarh,938,920,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,84,Shajapur,936,920,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,85,Bhopal,925,920,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,86,Ashoknagar,932,921,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,87,Singrauli,955,923,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,88,Jabalpur,931,923,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,89,Burhanpur,934,924,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,90,Sagar,931,925,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,91,Vidisha,943,926,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,92,Mandsaur,946,927,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,93,Neemuch,931,927,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,94,Dhar,944,928,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,95,Damoh,935,928,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,96,Ujjain,938,930,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,97,East Nimar,946,932,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,98,Raisen,936,932,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,99,West Nimar,962,938,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,100,Ratlam,956,939,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,101,Katni,952,939,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,102,Jhabua,967,943,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,103,Umaria,959,943,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,104,Barwani,970,948,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,105,Anuppur,977,950,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,106,Seoni,977,953,26,Madhya Pradesh,crs
+A2_244_multisectoral_2018,107,Satara,878,895,26,Maharashtra,explicit
+A2_244_multisectoral_2018,108,Dhule,907,898,26,Maharashtra,crs
+A2_244_multisectoral_2018,109,Nanded,929,910,26,Maharashtra,crs
+A2_244_multisectoral_2018,110,Akola,933,912,26,Maharashtra,crs
+A2_244_multisectoral_2018,111,Mumbai Suburban,923,913,26,Maharashtra,crs
+A2_244_multisectoral_2018,112,Mumbai City,922,914,26,Maharashtra,crs
+A2_244_multisectoral_2018,113,Wardha,928,919,27,Maharashtra,crs
+A2_244_multisectoral_2018,114,Sindhudurg,944,922,27,Maharashtra,crs
+A2_244_multisectoral_2018,115,Yavatmal,933,922,27,Maharashtra,crs
+A2_244_multisectoral_2018,116,Thane,931,924,27,Maharashtra,crs
+A2_244_multisectoral_2018,117,Nagpur,942,931,27,Maharashtra,crs
+A2_244_multisectoral_2018,118,Raigarh,939,935,27,Chhatisgarh,crs
+A2_244_multisectoral_2018,119,Amravati,941,935,27,Maharashtra,manual
+A2_244_multisectoral_2018,120,Ratnagiri,952,936,27,Maharashtra,crs
+A2_244_multisectoral_2018,121,Nandurbar,961,944,27,Maharashtra,crs
+A2_244_multisectoral_2018,122,Tamenglong,936,917,27,Manipur,crs
+A2_244_multisectoral_2018,123,Chandel,962,921,27,Manipur,crs
+A2_244_multisectoral_2018,124,Ukhrul,946,923,27,Manipur,crs
+A2_244_multisectoral_2018,125,Bishnupur,952,933,27,Manipur,crs
+A2_244_multisectoral_2018,126,Thoubal,967,935,27,Manipur,crs
+A2_244_multisectoral_2018,127,Imphal East,963,943,27,Manipur,crs
+A2_244_multisectoral_2018,128,Churachandpur,968,948,27,Manipur,crs
+A2_244_multisectoral_2018,129,Serchhip,974,949,27,Mizoram,explicit
+A2_244_multisectoral_2018,130,Mon,973,912,27,Nagaland,explicit
+A2_244_multisectoral_2018,131,Phek,926,913,27,Nagaland,crs
+A2_244_multisectoral_2018,132,Tuensang,968,933,27,Nagaland,crs
+A2_244_multisectoral_2018,133,Peren,968,935,27,Nagaland,crs
+A2_244_multisectoral_2018,134,Mokokchung,989,949,27,Nagaland,crs
+A2_244_multisectoral_2018,135,Wokha,985,956,27,Nagaland,crs
+A2_244_multisectoral_2018,136,New Delhi,898,894,27,Delhi,explicit
+A2_244_multisectoral_2018,137,Central,903,905,27,Delhi,fill
+A2_244_multisectoral_2018,138,Dhenkanal,925,877,27,Odisha,explicit
+A2_244_multisectoral_2018,139,Anugul,937,889,27,Odisha,crs
+A2_244_multisectoral_2018,140,Ganjam,939,908,27,Odisha,crs
+A2_244_multisectoral_2018,141,Cuttack,939,914,27,Odisha,crs
+A2_244_multisectoral_2018,142,Khordha,926,916,27,Odisha,fill
+A2_244_multisectoral_2018,143,Debagarh,956,927,27,Odisha,fill
+A2_244_multisectoral_2018,144,Sundargarh,970,946,27,Odisha,crs
+A2_244_multisectoral_2018,145,Sambalpur,959,940,27,Odisha,crs
+A2_244_multisectoral_2018,146,Kendrapara,940,926,27,Odisha,crs
+A2_244_multisectoral_2018,147,Jajapur,937,926,27,Odisha,crs
+A2_244_multisectoral_2018,148,Jharsuguda,949,943,27,Odisha,crs
+A2_244_multisectoral_2018,149,Bhadrak,943,942,27,Odisha,crs
+A2_244_multisectoral_2018,150,Baleshwar,944,943,27,Odisha,crs
+A2_244_multisectoral_2018,151,Kalahandi,984,957,27,Odisha,crs
+A2_244_multisectoral_2018,152,Bundi,912,894,27,Rajasthan,explicit
+A2_244_multisectoral_2018,153,Jalor,921,895,27,Rajasthan,crs
+A2_244_multisectoral_2018,154,Sirohi,918,897,28,Rajasthan,crs
+A2_244_multisectoral_2018,155,Nagaur,915,897,28,Rajasthan,crs
+A2_244_multisectoral_2018,156,Pali,925,899,28,Rajasthan,crs
+A2_244_multisectoral_2018,157,Kota,912,899,28,Rajasthan,crs
+A2_244_multisectoral_2018,158,Ajmer,922,901,28,Rajasthan,crs
+A2_244_multisectoral_2018,159,Churu,906,902,28,Rajasthan,crs
+A2_244_multisectoral_2018,160,Rajsamand,936,903,28,Rajasthan,crs
+A2_244_multisectoral_2018,161,Barmer,919,904,28,Rajasthan,crs
+A2_244_multisectoral_2018,162,Bikaner,920,908,28,Rajasthan,crs
+A2_244_multisectoral_2018,163,Jhalawar,934,912,28,Rajasthan,crs
+A2_244_multisectoral_2018,164,Chittaurgarh,926,912,28,Rajasthan,crs
+A2_244_multisectoral_2018,165,Baran,919,912,28,Rajasthan,crs
+A2_244_multisectoral_2018,166,Dungarpur,955,922,28,Rajasthan,crs
+A2_244_multisectoral_2018,167,Banswara,962,934,28,Rajasthan,crs
+A2_244_multisectoral_2018,168,Udaipur,947,924,28,Rajasthan,crs
+A2_244_multisectoral_2018,169,Bhilwara,949,928,28,Rajasthan,crs
+A2_244_multisectoral_2018,170,Pratapgarh,953,933,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,171,Ariyalur,949,897,28,Tamil Nadu,explicit
+A2_244_multisectoral_2018,172,Dharmapuri,826,913,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,173,Namakkal,889,914,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,174,Salem,851,916,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,175,Perambalur,937,913,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,176,Viluppuram,961,941,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,177,Tiruvannamalai,948,930,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,178,Thiruvallur,957,946,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,179,Tiruchirappalli (Trichy),955,947,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,180,Chennai,972,950,28,Tamil Nadu,crs
+A2_244_multisectoral_2018,181,Warangal Urban,955,923,28,Telangana,manual
+A2_244_multisectoral_2018,182,Nalgonda,952,923,28,Andhra Pradesh,crs
+A2_244_multisectoral_2018,183,Mahbubnagar,952,925,28,Telangana,manual
+A2_244_multisectoral_2018,184,Rangareddy,959,933,28,Telangana,crs
+A2_244_multisectoral_2018,185,Adilabad,962,934,28,Andhra Pradesh,crs
+A2_244_multisectoral_2018,186,Karimnagar,962,935,28,Andhra Pradesh,crs
+A2_244_multisectoral_2018,187,Nizamabad,959,948,28,Andhra Pradesh,crs
+A2_244_multisectoral_2018,188,Kanpur Nagar,869,873,28,Uttar Pradesh,explicit
+A2_244_multisectoral_2018,189,Varanasi,919,885,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,190,Allahabad (Prayagraj),917,893,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,191,Kanshiram Nagar (Kasganj),905,893,28,Uttar Pradesh,manual
+A2_244_multisectoral_2018,192,Auraiya,894,896,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,193,Kanpur Dehat,892,897,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,194,Kannauj,912,898,28,Uttar Pradesh,crs
+A2_244_multisectoral_2018,195,Budaun,890,899,29,Uttar Pradesh,manual
+A2_244_multisectoral_2018,196,Hardoi,914,899,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,197,Ballia,942,900,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,198,Mirzapur,928,902,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,199,Banda,917,902,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,200,Sant Ravidas Nagar (Bhadohi),916,902,29,Uttar Pradesh,manual
+A2_244_multisectoral_2018,201,Shahjahanpur,895,903,29,Uttar Pradesh,manual
+A2_244_multisectoral_2018,202,(Amroha),911,903,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,203,Bareilly,906,903,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,204,Chitrakoot,928,907,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,205,Fatehpur,927,907,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,206,Ghazipur,934,908,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,207,Gorakhpur,934,909,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,208,Chandauli,937,911,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,209,Pilibhit,941,912,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,210,Lucknow,915,915,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,211,Moradabad,912,916,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,212,Lalitpur,931,916,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,213,Pratapgarh,936,917,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,214,Jaunpur,930,918,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,215,Azamgarh,949,919,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,216,Unnao,923,920,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,217,Lakhimpur Kheri,943,921,29,Uttar Pradesh,manual
+A2_244_multisectoral_2018,218,Sultanpur,941,922,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,219,Kaushambi,946,923,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,220,Sonbhadra,957,925,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,221,Deoria,948,925,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,222,Gonda,952,926,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,223,Mau,946,926,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,224,Rae Bareli,941,926,29,Uttar Pradesh,manual
+A2_244_multisectoral_2018,225,Shrawasti,944,928,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,226,Kushinagar,955,929,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,227,Basti,938,929,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,228,Sitapur,936,930,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,229,Maharajganj,958,931,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,230,Faizabad (Ayodhya),945,931,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,231,Ambedkar Nagar,942,932,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,232,Bara Banki,941,932,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,233,Bahraich,965,935,29,Uttar Pradesh,crs
+A2_244_multisectoral_2018,234,Siddharthnagar,964,935,30,Uttar Pradesh,manual
+A2_244_multisectoral_2018,235,Tehri Garhwal,927,897,30,Uttarakhand,explicit
+A2_244_multisectoral_2018,236,Udham Singh Nagar,913,899,30,Uttarakhand,manual
+A2_244_multisectoral_2018,237,Nainital,911,902,30,Uttarakhand,crs
+A2_244_multisectoral_2018,238,Bageshwar,931,904,30,Uttarakhand,crs
+A2_244_multisectoral_2018,239,Garhwal,930,904,30,Uttarakhand,manual
+A2_244_multisectoral_2018,240,Rudraprayag,953,905,30,Uttarakhand,crs
+A2_244_multisectoral_2018,241,Uttarkashi,942,916,30,Uttarakhand,crs
+A2_244_multisectoral_2018,242,Almora,932,922,30,Uttarakhand,crs
+A2_244_multisectoral_2018,243,Koch Bihar,964,948,30,West Bengal,explicit
+A2_244_multisectoral_2018,244,Bankura,953,949,30,West Bengal,crs
+A3_235_media_2018,1,South Andaman,949,969,31,A. & N. Islands,crs
+A3_235_media_2018,2,North & Middle Andaman,977,974,31,A. & N. Islands,crs
+A3_235_media_2018,3,Srikakulam,967,954,31,Andhra Pradesh,explicit
+A3_235_media_2018,4,Vizianagaram,980,960,31,Andhra Pradesh,crs
+A3_235_media_2018,5,Visakhapatnam,976,961,31,Andhra Pradesh,crs
+A3_235_media_2018,6,West Godavari,970,964,31,Andhra Pradesh,crs
+A3_235_media_2018,7,East Godavari,978,968,31,Andhra Pradesh,crs
+A3_235_media_2018,8,Tirap,941,961,31,Arunachal Pradesh,crs
+A3_235_media_2018,9,Lower Subansiri,972,966,31,Arunachal Pradesh,crs
+A3_235_media_2018,10,Lohit,933,966,31,Arunachal Pradesh,crs
+A3_235_media_2018,11,Upper Subansiri,985,970,31,Arunachal Pradesh,crs
+A3_235_media_2018,12,West Kameng,955,973,31,Arunachal Pradesh,crs
+A3_235_media_2018,13,Papum Pare,978,977,31,Arunachal Pradesh,crs
+A3_235_media_2018,14,Changlang,954,979,31,Arunachal Pradesh,crs
+A3_235_media_2018,15,Tawang,948,986,31,Arunachal Pradesh,crs
+A3_235_media_2018,16,East Siang,958,988,31,Arunachal Pradesh,crs
+A3_235_media_2018,17,Anjaw,932,991,31,Arunachal Pradesh,crs
+A3_235_media_2018,18,Dhemaji,970,950,31,Assam,explicit
+A3_235_media_2018,19,Cachar,961,954,31,Assam,crs
+A3_235_media_2018,20,Kokrajhar,955,954,31,Assam,crs
+A3_235_media_2018,21,Hailakandi,927,954,31,Assam,crs
+A3_235_media_2018,22,Morigaon,966,956,31,Assam,crs
+A3_235_media_2018,23,Karbi Anglong,974,959,31,Assam,crs
+A3_235_media_2018,24,Lakhimpur,967,959,31,Assam,crs
+A3_235_media_2018,25,Sivasagar,968,960,31,Assam,crs
+A3_235_media_2018,26,Tinsukia,958,960,31,Assam,crs
+A3_235_media_2018,27,Barpeta,961,961,31,Assam,crs
+A3_235_media_2018,28,Dibrugarh,962,962,31,Assam,crs
+A3_235_media_2018,29,lpara,974,963,31,Goa,explicit
+A3_235_media_2018,30,Golaghat,963,963,31,Assam,crs
+A3_235_media_2018,31,Nagaon,975,964,31,Assam,crs
+A3_235_media_2018,32,Jorhat,967,964,31,Assam,crs
+A3_235_media_2018,33,Sonitpur,974,966,31,Assam,crs
+A3_235_media_2018,34,Baksa,961,966,32,Assam,crs
+A3_235_media_2018,35,Dima Hasao,955,967,32,Assam,crs
+A3_235_media_2018,36,Nalbari,961,967,32,Assam,crs
+A3_235_media_2018,37,Kamrup,963,967,32,Assam,crs
+A3_235_media_2018,38,Chirang,958,968,32,Assam,crs
+A3_235_media_2018,39,Dhubri,964,968,32,Assam,crs
+A3_235_media_2018,40,Darrang,977,969,32,Assam,crs
+A3_235_media_2018,41,Bongaigaon,972,969,32,Assam,crs
+A3_235_media_2018,42,Karimganj,965,969,32,Assam,crs
+A3_235_media_2018,43,Udalguri,975,973,32,Assam,crs
+A3_235_media_2018,44,Jehanabad,915,922,32,Bihar,crs
+A3_235_media_2018,45,Munger,914,922,32,Bihar,crs
+A3_235_media_2018,46,Sheohar,916,929,32,Bihar,crs
+A3_235_media_2018,47,Madhepura,927,930,32,Bihar,crs
+A3_235_media_2018,48,Sitamarhi,924,930,32,Bihar,crs
+A3_235_media_2018,49,Darbhanga,915,931,32,Bihar,crs
+A3_235_media_2018,50,Saharsa,912,933,32,Bihar,crs
+A3_235_media_2018,51,Buxar,925,934,32,Bihar,crs
+A3_235_media_2018,52,Siwan,934,940,32,Bihar,crs
+A3_235_media_2018,53,Arwal,920,940,32,Bihar,crs
+A3_235_media_2018,54,Kaimur (Bhabua),940,942,32,Bihar,crs
+A3_235_media_2018,55,Aurangabad,943,944,32,Bihar,crs
+A3_235_media_2018,56,Supaul,925,944,32,Bihar,crs
+A3_235_media_2018,57,Pashchim Champaran,953,953,32,Bihar,crs
+A3_235_media_2018,58,Purnia,967,954,32,Bihar,crs
+A3_235_media_2018,59,Gopalganj,964,954,32,Bihar,crs
+A3_235_media_2018,60,Jamui,963,956,32,Bihar,crs
+A3_235_media_2018,61,Araria,963,957,32,Bihar,crs
+A3_235_media_2018,62,Gaya,968,960,32,Bihar,crs
+A3_235_media_2018,63,Katihar,966,961,32,Bihar,crs
+A3_235_media_2018,64,Kishanganj,947,971,32,Bihar,crs
+A3_235_media_2018,65,Janjgir – Champa,966,950,32,Chhatisgarh,crs
+A3_235_media_2018,66,Bilaspur,965,961,32,Chhatisgarh,crs
+A3_235_media_2018,67,Surguja,977,962,32,Chhatisgarh,crs
+A3_235_media_2018,68,Durg,966,963,32,Chhatisgarh,crs
+A3_235_media_2018,69,Korba,978,966,32,Chhatisgarh,crs
+A3_235_media_2018,70,Koriya,970,968,32,Chhatisgarh,crs
+A3_235_media_2018,71,Raipur,965,968,32,Chhatisgarh,crs
+A3_235_media_2018,72,Mahasamund,979,971,32,Chhatisgarh,crs
+A3_235_media_2018,73,Dhamtari,976,973,32,Chhatisgarh,crs
+A3_235_media_2018,74,Uttar Bastar Kanker,975,978,32,Chhattisgarh,crs
+A3_235_media_2018,75,Jashpur,975,980,33,Chhatisgarh,crs
+A3_235_media_2018,76,Kabeerdham,970,983,33,Chhattisgarh,crs
+A3_235_media_2018,77,Rajnandgaon,984,986,33,Chhatisgarh,crs
+A3_235_media_2018,78,Narayanpur,999,989,33,Chhattisgarh,crs
+A3_235_media_2018,79,Bastar,1009,994,33,Chhatisgarh,crs
+A3_235_media_2018,80,Dakshin Bastar Dantewada,1023,1005,33,Chhattisgarh,crs
+A3_235_media_2018,81,South Goa,937,946,33,Goa,explicit
+A3_235_media_2018,82,Bharuch,918,920,33,Gujarat,crs
+A3_235_media_2018,83,Navsari,915,923,33,Gujarat,crs
+A3_235_media_2018,84,Tapi,951,953,33,Gujarat,crs
+A3_235_media_2018,85,The Dangs,974,964,33,Gujarat,crs
+A3_235_media_2018,86,Chamba,955,953,33,Himachal Pradesh,crs
+A3_235_media_2018,87,Kullu,960,962,33,Himachal Pradesh,crs
+A3_235_media_2018,88,Kinnaur,979,963,33,Himachal Pradesh,crs
+A3_235_media_2018,89,Lahul & Spiti,961,1033,33,Himachal Pradesh,crs
+A3_235_media_2018,90,Kargil,980,977,33,Jammu & Kashmir,crs
+A3_235_media_2018,91,Godda,978,960,33,Jharkhand,explicit
+A3_235_media_2018,92,Sahibganj,975,960,33,Jharkhand,fill
+A3_235_media_2018,93,Garhwa,962,960,33,Jharkhand,crs
+A3_235_media_2018,94,Gumla,975,963,33,Jharkhand,crs
+A3_235_media_2018,95,Khunti,966,964,33,Jharkhand,crs
+A3_235_media_2018,96,Dumka,975,966,33,Jharkhand,crs
+A3_235_media_2018,97,Chatra,976,967,33,Jharkhand,crs
+A3_235_media_2018,98,Latehar,976,968,33,Jharkhand,crs
+A3_235_media_2018,99,Simdega,978,969,33,Jharkhand,crs
+A3_235_media_2018,100,Lohardaga,945,970,33,Jharkhand,crs
+A3_235_media_2018,101,Pakur,964,975,33,Jharkhand,crs
+A3_235_media_2018,102,Pashchimi Singhbhum,978,983,33,Jharkhand,fill
+A3_235_media_2018,103,Belgaum (Belagavi),921,934,33,Karnataka,explicit
+A3_235_media_2018,104,Mandya,934,939,33,Karnataka,crs
+A3_235_media_2018,105,Bidar,941,942,33,Karnataka,crs
+A3_235_media_2018,106,Gulbarga (Kalaburagi),931,943,33,Karnataka,crs
+A3_235_media_2018,107,Dharwad,943,944,33,Karnataka,crs
+A3_235_media_2018,108,Bangalore Urban,943,944,33,Karnataka,manual
+A3_235_media_2018,109,Chitradurga,946,947,33,Karnataka,crs
+A3_235_media_2018,110,Davanagere,946,948,33,Karnataka,crs
+A3_235_media_2018,111,Raichur,964,950,33,Karnataka,crs
+A3_235_media_2018,112,Bangalore Rural,939,950,33,Karnataka,manual
+A3_235_media_2018,113,Yadgir,952,951,33,Karnataka,crs
+A3_235_media_2018,114,Chamarajanagar,964,953,34,Karnataka,crs
+A3_235_media_2018,115,Chikkaballapura,952,953,34,Karnataka,fill
+A3_235_media_2018,116,Uttara Kannada,946,955,34,Karnataka,crs
+A3_235_media_2018,117,Koppal,953,958,34,Karnataka,crs
+A3_235_media_2018,118,Udupi,958,958,34,Karnataka,crs
+A3_235_media_2018,119,Tumkur (Tumakuru),949,959,34,Karnataka,crs
+A3_235_media_2018,120,Bellary (Ballari),947,960,34,Karnataka,crs
+A3_235_media_2018,121,Shimoga (Shivamogga),956,960,34,Karnataka,fill
+A3_235_media_2018,122,Mysore (Mysuru),962,961,34,Karnataka,crs
+A3_235_media_2018,123,Kolar,965,962,34,Karnataka,crs
+A3_235_media_2018,124,Ramanagara,945,962,34,Karnataka,crs
+A3_235_media_2018,125,Chikmagalur (Chikkamagaluru),959,969,34,Karnataka,manual
+A3_235_media_2018,126,Hassan,958,973,34,Karnataka,crs
+A3_235_media_2018,127,Kodagu,977,978,34,Karnataka,crs
+A3_235_media_2018,128,Alappuzha,956,951,34,Kerala,crs
+A3_235_media_2018,129,Ernakulam,954,961,34,Kerala,crs
+A3_235_media_2018,130,Kasaragod,959,961,34,Kerala,crs
+A3_235_media_2018,131,Idukki,969,964,34,Kerala,crs
+A3_235_media_2018,132,Kottayam,962,964,34,Kerala,crs
+A3_235_media_2018,133,Thiruvananthapuram,962,964,34,Kerala,crs
+A3_235_media_2018,134,Wayanad,959,965,34,Kerala,crs
+A3_235_media_2018,135,Malappuram,960,965,34,Kerala,crs
+A3_235_media_2018,136,Palakkad,963,967,34,Kerala,crs
+A3_235_media_2018,137,Kozhikode,959,969,34,Kerala,crs
+A3_235_media_2018,138,Kannur,962,971,34,Kerala,crs
+A3_235_media_2018,139,Kollam,960,973,34,Kerala,crs
+A3_235_media_2018,140,Pathanamthitta,967,976,34,Kerala,crs
+A3_235_media_2018,141,Harda,925,928,34,Madhya Pradesh,crs
+A3_235_media_2018,142,Shahdol,969,950,34,Madhya Pradesh,crs
+A3_235_media_2018,143,Chhindwara,958,956,34,Madhya Pradesh,crs
+A3_235_media_2018,144,Betul,969,957,34,Madhya Pradesh,crs
+A3_235_media_2018,145,Balaghat,968,967,34,Madhya Pradesh,crs
+A3_235_media_2018,146,Dindori,989,970,34,Madhya Pradesh,crs
+A3_235_media_2018,147,Mandla,981,970,34,Madhya Pradesh,crs
+A3_235_media_2018,148,Alirajpur,982,978,34,Madhya Pradesh,crs
+A3_235_media_2018,149,Bhandara,956,950,34,Maharashtra,crs
+A3_235_media_2018,150,Chandrapur,939,953,34,Maharashtra,crs
+A3_235_media_2018,151,Gondiya,958,956,34,Maharashtra,fill
+A3_235_media_2018,152,Gadchiroli,966,961,34,Maharashtra,crs
+A3_235_media_2018,153,Imphal West,943,949,34,Manipur,explicit
+A3_235_media_2018,154,East Khasi Hills,972,964,35,Meghalaya,crs
+A3_235_media_2018,155,West Khasi Hills,975,967,35,Meghalaya,explicit
+A3_235_media_2018,156,South Garo Hills,971,974,35,Meghalaya,crs
+A3_235_media_2018,157,Jaintia Hills,995,976,35,Meghalaya,crs
+A3_235_media_2018,158,West Garo Hills,959,976,35,Meghalaya,crs
+A3_235_media_2018,159,East Garo Hills,972,980,35,Meghalaya,crs
+A3_235_media_2018,160,Lunglei,962,963,35,Mizoram,crs
+A3_235_media_2018,161,Lawngtlai,947,967,35,Mizoram,explicit
+A3_235_media_2018,162,Champhai,974,971,35,Mizoram,crs
+A3_235_media_2018,163,Mamit,937,979,35,Mizoram,crs
+A3_235_media_2018,164,Aizawl,973,979,35,Mizoram,crs
+A3_235_media_2018,165,Kolasib,973,980,35,Mizoram,crs
+A3_235_media_2018,166,Zunheboto,944,948,35,Nagaland,crs
+A3_235_media_2018,167,Kiphire,936,948,35,Nagaland,crs
+A3_235_media_2018,168,Dimapur,970,966,35,Nagaland,crs
+A3_235_media_2018,169,Kohima,967,985,35,Nagaland,crs
+A3_235_media_2018,170,Jagatsinghapur,926,929,35,Odisha,manual
+A3_235_media_2018,171,Puri,931,932,35,Odisha,crs
+A3_235_media_2018,172,Subarnapur,967,952,35,Odisha,crs
+A3_235_media_2018,173,Balangir,967,955,35,Odisha,explicit
+A3_235_media_2018,174,Bargarh,957,957,35,Odisha,crs
+A3_235_media_2018,175,Mayurbhanj,956,960,35,Odisha,crs
+A3_235_media_2018,176,Kandhamal,970,962,35,Odisha,crs
+A3_235_media_2018,177,Rayagada,981,965,35,Odisha,crs
+A3_235_media_2018,178,Kendujhar,962,967,35,Odisha,fill
+A3_235_media_2018,179,Gajapati,964,967,35,Odisha,crs
+A3_235_media_2018,180,Baudh,966,978,35,Odisha,fill
+A3_235_media_2018,181,Koraput,983,979,35,Odisha,crs
+A3_235_media_2018,182,Nuapada,969,981,35,Odisha,crs
+A3_235_media_2018,183,Malkangiri,982,992,35,Odisha,crs
+A3_235_media_2018,184,Nabarangapur,999,998,35,Odisha,manual
+A3_235_media_2018,185,Karaikal,979,969,35,Puducherry,crs
+A3_235_media_2018,186,Puducherry,967,970,35,Puducherry,crs
+A3_235_media_2018,187,Mahe,910,978,35,Puducherry,crs
+A3_235_media_2018,188,South District,969,953,35,Sikkim,crs
+A3_235_media_2018,189,East District,950,960,35,Sikkim,crs
+A3_235_media_2018,190,West District,966,964,35,Sikkim,crs
+A3_235_media_2018,191,Krishnagiri,905,926,35,Tamil Nadu,explicit
+A3_235_media_2018,192,Madurai,926,932,35,Tamil Nadu,crs
+A3_235_media_2018,193,Dindigul,930,934,35,Tamil Nadu,crs
+A3_235_media_2018,194,Theni,891,934,35,Tamil Nadu,crs
+A3_235_media_2018,195,Karur,930,939,36,Tamil Nadu,crs
+A3_235_media_2018,196,Vellore,943,944,36,Tamil Nadu,crs
+A3_235_media_2018,197,Tiruppur,954,952,36,Tamil Nadu,crs
+A3_235_media_2018,198,Erode,935,953,36,Tamil Nadu,crs
+A3_235_media_2018,199,Virudhunagar,958,955,36,Tamil Nadu,crs
+A3_235_media_2018,200,Coimbatore,968,956,36,Tamil Nadu,crs
+A3_235_media_2018,201,Thanjavur,959,957,36,Tamil Nadu,crs
+A3_235_media_2018,202,Thiruvarur,970,958,36,Tamil Nadu,crs
+A3_235_media_2018,203,Nagapattinam,963,959,36,Tamil Nadu,crs
+A3_235_media_2018,204,Kancheepuram,961,959,36,Tamil Nadu,crs
+A3_235_media_2018,205,Sivaganga,952,960,36,Tamil Nadu,crs
+A3_235_media_2018,206,Pudukkottai,955,960,36,Tamil Nadu,crs
+A3_235_media_2018,207,Tirunelveli,957,960,36,Tamil Nadu,crs
+A3_235_media_2018,208,Ramanathapuram,964,961,36,Tamil Nadu,crs
+A3_235_media_2018,209,Thoothukkudi (Tuticorin),953,963,36,Tamil Nadu,crs
+A3_235_media_2018,210,Kanyakumari,968,964,36,Tamil Nadu,crs
+A3_235_media_2018,211,The Nilgiris,979,985,36,Tamil Nadu,crs
+A3_235_media_2018,212,Telengana Medak,964,952,36,Andhra Pradesh,crs
+A3_235_media_2018,213,Khammam,971,958,36,Andhra Pradesh,crs
+A3_235_media_2018,214,West Tripura,967,952,36,Tripura,crs
+A3_235_media_2018,215,Dhalai,965,968,36,Tripura,crs
+A3_235_media_2018,216,North Tripura,970,969,36,Tripura,crs
+A3_235_media_2018,217,Rampur,922,924,36,Uttar Pradesh,crs
+A3_235_media_2018,218,Sant Kabir Nagar,941,942,36,Uttar Pradesh,crs
+A3_235_media_2018,219,Balrampur,961,950,36,Chhattisgarh,crs
+A3_235_media_2018,220,Purba Medinipur,942,946,36,West Bengal,crs
+A3_235_media_2018,221,Maldah,964,950,36,West Bengal,crs
+A3_235_media_2018,222,Barddhaman,957,951,36,West Bengal,crs
+A3_235_media_2018,223,Hugli,951,952,36,West Bengal,crs
+A3_235_media_2018,224,Uttar Dinajpur,965,953,36,West Bengal,crs
+A3_235_media_2018,225,Puruliya,964,953,36,West Bengal,crs
+A3_235_media_2018,226,Darjiling,962,953,36,West Bengal,crs
+A3_235_media_2018,227,Jalpaiguri,969,955,36,West Bengal,crs
+A3_235_media_2018,228,North 24 Parganas,957,956,36,West Bengal,manual
+A3_235_media_2018,229,Dakshin Dinajpur,966,957,36,West Bengal,crs
+A3_235_media_2018,230,Birbhum,964,959,36,West Bengal,crs
+A3_235_media_2018,231,Nadia,972,960,36,West Bengal,crs
+A3_235_media_2018,232,Haora,956,962,36,West Bengal,crs
+A3_235_media_2018,233,South 24 Parganas,964,963,36,West Bengal,manual

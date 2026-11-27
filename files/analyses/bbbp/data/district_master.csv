@@ -1,0 +1,812 @@
+state,mkey,name,first_year,last_year,n_years,district_id
+Andaman & Nicobar,nicobar,Nicobar,2009,2023,13,1
+Andaman & Nicobar,northmiddleandaman,N & M Andaman,2009,2023,13,2
+Andaman & Nicobar,southandaman,South Andaman,2009,2023,15,3
+Andhra Pradesh,adilabad,Adilabad,2009,2012,4,4
+Andhra Pradesh,alluriseetharamaraju,Alluri Seetha Rama Raju,2022,2023,2,5
+Andhra Pradesh,anakapalli,Anakapalli,2022,2023,2,6
+Andhra Pradesh,anantapur,Ananthapur,2009,2023,15,7
+Andhra Pradesh,annamayya,Annamayya,2022,2023,2,8
+Andhra Pradesh,bapatla,Bapatla,2022,2023,2,9
+Andhra Pradesh,chittoor,Chittoor,2009,2023,15,10
+Andhra Pradesh,eastgodavari,East Godavari,2009,2023,15,11
+Andhra Pradesh,eluru,Eluru,2022,2023,2,12
+Andhra Pradesh,guntur,Guntur,2009,2023,15,13
+Andhra Pradesh,hyderabad,Hyderabad,2009,2012,4,14
+Andhra Pradesh,kakinada,Kakinada,2022,2023,2,15
+Andhra Pradesh,karimnagar,Karimnagar,2009,2012,4,16
+Andhra Pradesh,khammam,Khammam,2009,2012,4,17
+Andhra Pradesh,konaseema,Konaseema,2022,2023,2,18
+Andhra Pradesh,krishna,Krishna,2009,2023,15,19
+Andhra Pradesh,kurnool,Kurnool,2009,2023,15,20
+Andhra Pradesh,mahbubnagar,Mahaboobnagar,2009,2012,4,21
+Andhra Pradesh,medak,Medak,2009,2012,4,22
+Andhra Pradesh,nalgonda,Nalgonda,2009,2012,4,23
+Andhra Pradesh,nandyal,Nandyal,2022,2023,2,24
+Andhra Pradesh,nellore,Nellore,2009,2021,13,25
+Andhra Pradesh,nizamabad,Nizamabad,2009,2012,4,26
+Andhra Pradesh,ntr,NTR,2022,2023,2,27
+Andhra Pradesh,palnadu,Palnadu,2022,2023,2,28
+Andhra Pradesh,parvathipurammanyam,Parvathipuram Manyam,2022,2023,2,29
+Andhra Pradesh,prakasam,Prakasham,2009,2023,15,30
+Andhra Pradesh,rangareddi,Rangareddi,2009,2012,4,31
+Andhra Pradesh,spsrnellore,SPSR Nellore,2022,2023,2,32
+Andhra Pradesh,srikakulam,Srikakulam,2009,2023,15,33
+Andhra Pradesh,srisathyasai,Sri Sathya Sai,2022,2023,2,34
+Andhra Pradesh,tirupati,Tirupati,2022,2023,2,35
+Andhra Pradesh,visakhapatnam,Visakhapatnam,2009,2023,15,36
+Andhra Pradesh,vizianagaram,Vizianagaram,2009,2023,15,37
+Andhra Pradesh,warangal,Warangal,2009,2012,4,38
+Andhra Pradesh,westgodavari,West Godavari,2009,2023,15,39
+Andhra Pradesh,ysr,Ysr Kadapa,2009,2023,15,40
+Arunachal Pradesh,anjaw,Anjaw,2009,2023,15,41
+Arunachal Pradesh,changlang,Changlang,2009,2023,15,42
+Arunachal Pradesh,dibangvalley,Dibang Valley,2009,2023,15,43
+Arunachal Pradesh,eastkameng,East Kameng,2009,2023,15,44
+Arunachal Pradesh,eastsiang,East Siang,2009,2023,15,45
+Arunachal Pradesh,kamle,Kamle,2022,2023,2,46
+Arunachal Pradesh,kradaadi,Kra- Daadi,2017,2023,7,47
+Arunachal Pradesh,kurungkumey,Kurung Kumey,2009,2023,15,48
+Arunachal Pradesh,leparada,Leparada,2022,2023,2,49
+Arunachal Pradesh,lohit,Lohit,2009,2023,15,50
+Arunachal Pradesh,longding,Longding,2013,2023,11,51
+Arunachal Pradesh,lowerdibangvalley,Lower Dibang Valley,2009,2023,15,52
+Arunachal Pradesh,lowersiang,Lower Siang,2022,2023,2,53
+Arunachal Pradesh,lowersubansiri,Lower Subansiri,2009,2023,15,54
+Arunachal Pradesh,namsai,Namsai,2015,2023,9,55
+Arunachal Pradesh,pakkekessang,Pakke-kessang,2022,2023,2,56
+Arunachal Pradesh,papumpare,Papum Pare,2009,2023,15,57
+Arunachal Pradesh,shiyomi,Shi-Yomi,2022,2023,2,58
+Arunachal Pradesh,siang,Siang,2016,2023,8,59
+Arunachal Pradesh,tawang,Tawang,2009,2023,15,60
+Arunachal Pradesh,tirap,Tirap,2009,2023,15,61
+Arunachal Pradesh,uppersiang,Upper Siang,2009,2023,15,62
+Arunachal Pradesh,uppersubansiri,Upper Subansiri,2009,2023,15,63
+Arunachal Pradesh,westkameng,West Kameng,2009,2023,15,64
+Arunachal Pradesh,westsiang,West Siang,2009,2023,15,65
+Assam,baksa,Baksa,2009,2023,15,66
+Assam,barpeta,Barpeta,2009,2023,6,67
+Assam,biswanath,Biswanath,2023,2023,1,68
+Assam,bongaigaon,Bongaigaon,2009,2023,15,69
+Assam,borpeta,Borpeta,2012,2021,9,70
+Assam,cachar,Cachar,2009,2023,15,71
+Assam,charaideo,Charaideo,2023,2023,1,72
+Assam,chirang,Chirang,2009,2023,15,73
+Assam,darrang,Darrang,2009,2023,15,74
+Assam,dhemaji,Dhemaji,2009,2023,15,75
+Assam,dhubri,Dhubri,2009,2023,15,76
+Assam,dibrugarh,Dibrugarh,2009,2023,15,77
+Assam,dimahasao,Dima Hasao,2013,2023,11,78
+Assam,goalpara,Goalpara,2009,2023,15,79
+Assam,golaghat,Golaghat,2009,2023,15,80
+Assam,hailakandi,Hailakandi,2009,2023,15,81
+Assam,hojai,Hojai,2023,2023,1,82
+Assam,jorhat,Jorhat,2009,2023,15,83
+Assam,kamrup,Kamrup,2009,2023,15,84
+Assam,kamrupmetropolitan,Kamrup Metropolitan,2010,2023,13,85
+Assam,karbianglong,Karbi Anglong,2009,2023,15,86
+Assam,karimganj,Karimganj,2009,2023,15,87
+Assam,kokrajhar,Kokrajhar,2009,2023,15,88
+Assam,lakhimpur,Lakhimpur,2009,2023,15,89
+Assam,majuli,Majuli,2023,2023,1,90
+Assam,morigaon,Morigaon,2009,2023,15,91
+Assam,nagaon,Nagaon,2009,2023,15,92
+Assam,nalbari,Nalbari,2009,2023,15,93
+Assam,nchills,N C Hills (Dima Hasao),2010,2012,3,94
+Assam,northcacharhills,North Cachar Hills,2009,2009,1,95
+Assam,sibsagar,Sibsagar,2009,2021,5,96
+Assam,sivasagar,Sivasagar,2010,2023,10,97
+Assam,sonitpur,Sonitpur,2009,2023,15,98
+Assam,southsalmaramankachar,South Salmara Mankachar,2023,2023,1,99
+Assam,tinsukia,Tinsukia,2009,2023,15,100
+Assam,udalguri,Udalguri,2009,2023,15,101
+Assam,westkarbianglong,West Karbi Anglong,2023,2023,1,102
+Bihar,araria,Araria,2009,2023,13,103
+Bihar,arwal,Arwal,2009,2023,12,104
+Bihar,aurangabad,Aurangabad,2009,2023,13,105
+Bihar,banka,Banka,2009,2023,13,106
+Bihar,begusarai,Begusarai,2009,2023,13,107
+Bihar,bhagalpur,Bhagalpur,2009,2023,13,108
+Bihar,bhojpur,Bhojpur,2009,2023,13,109
+Bihar,buxar,Buxar,2009,2023,13,110
+Bihar,darbhanga,Darbhanga,2009,2023,13,111
+Bihar,eastchamparan,East Champaran,2009,2023,13,112
+Bihar,gaya,Gaya,2009,2023,13,113
+Bihar,gopalganj,Gopalganj,2009,2023,13,114
+Bihar,jamui,Jamui,2009,2023,13,115
+Bihar,jehanabad,Jehanabad,2009,2023,13,116
+Bihar,kaimur,Kaimur,2009,2023,13,117
+Bihar,katihar,Katihar,2009,2023,13,118
+Bihar,khagaria,Khagaria,2009,2023,13,119
+Bihar,kishanganj,Kishanganj,2009,2023,13,120
+Bihar,lakhisarai,Lakhisarai,2009,2023,13,121
+Bihar,madhepura,Madhepura,2009,2023,13,122
+Bihar,madhubani,Madhubani,2009,2023,13,123
+Bihar,munger,Munger,2009,2023,13,124
+Bihar,muzaffarpur,Muzaffarpur,2009,2023,13,125
+Bihar,nalanda,Nalanda,2009,2023,13,126
+Bihar,nawada,Nawada,2009,2023,13,127
+Bihar,patna,Patna,2009,2023,13,128
+Bihar,purnea,Purnea,2013,2018,6,129
+Bihar,purnia,Purnia,2009,2023,7,130
+Bihar,rohtas,Rohtas,2009,2023,13,131
+Bihar,saharsa,Saharsa,2009,2023,13,132
+Bihar,samastipur,Samastipur,2009,2023,13,133
+Bihar,saran,Saran,2009,2023,13,134
+Bihar,sheikhpura,Sheikhpura,2009,2023,13,135
+Bihar,sheohar,Sheohar,2009,2023,13,136
+Bihar,sitamarhi,Sitamarhi,2009,2023,13,137
+Bihar,siwan,Siwan,2009,2023,13,138
+Bihar,supaul,Supaul,2009,2023,13,139
+Bihar,vaishali,Vaishali,2009,2023,13,140
+Bihar,westchamparan,West Champaran,2009,2023,13,141
+Chandigarh,chandigarh,Chandigarh,2009,2023,15,142
+Chhattisgarh,balod,Balod,2012,2023,12,143
+Chhattisgarh,balodabazar,Balodabazar-Bhatapara,2012,2023,12,144
+Chhattisgarh,balrampur,Balrampur-Ramanujganj,2012,2023,12,145
+Chhattisgarh,bastar,Bastar,2009,2023,15,146
+Chhattisgarh,bemetara,Bemetara,2012,2023,12,147
+Chhattisgarh,bharatpur,Bharatpur(MCB),2023,2023,1,148
+Chhattisgarh,bilaspur,Bilaspur,2009,2023,15,149
+Chhattisgarh,dakshinbastardantewada,Dakshin Bastar Dantewada,2023,2023,1,150
+Chhattisgarh,dantewada,Dantewada,2009,2022,14,151
+Chhattisgarh,dhamtari,Dhamtari,2009,2023,15,152
+Chhattisgarh,durg,Durg,2009,2023,15,153
+Chhattisgarh,gariyaband,Gariyaband,2012,2023,12,154
+Chhattisgarh,gaurellapendramarwahi,Gaurela-Pendra-Marwahi,2020,2023,4,155
+Chhattisgarh,janjgirchampa,Janjgir - Champa,2009,2023,15,156
+Chhattisgarh,jashpur,Jashpur,2009,2023,15,157
+Chhattisgarh,kabeerdham,Kabeerdham,2011,2023,13,158
+Chhattisgarh,kanker,Kanker,2009,2022,14,159
+Chhattisgarh,kawardha,Kawardha (Kabeer Dham),2009,2010,2,160
+Chhattisgarh,khairagarhchhuikhadangandai,Khairagarh-Chhuikhadan-Gandai,2023,2023,1,161
+Chhattisgarh,kondagaon,Kondagaon,2012,2023,12,162
+Chhattisgarh,korba,Korba,2009,2023,15,163
+Chhattisgarh,koriya,Koriya,2009,2023,15,164
+Chhattisgarh,mahasumund,Mahasamund,2009,2023,15,165
+Chhattisgarh,mohlamanpurambagarhchowki,Mohla-Manpur-Ambagarh Chowki,2023,2023,1,166
+Chhattisgarh,mungeli,Mungeli,2012,2023,12,167
+Chhattisgarh,narayanpur,Narayanpur,2011,2023,13,168
+Chhattisgarh,raigarh,Raigarh,2009,2023,15,169
+Chhattisgarh,raipur,Raipur,2009,2023,15,170
+Chhattisgarh,rajnandgaon,Rajnandgaon,2009,2023,15,171
+Chhattisgarh,sakti,Sakti,2023,2023,1,172
+Chhattisgarh,sarangarhbilaigarh,Sarangarh-Bilaigarh,2023,2023,1,173
+Chhattisgarh,sukma,Sukma,2012,2023,12,174
+Chhattisgarh,surajpur,Surajpur,2012,2023,12,175
+Chhattisgarh,surguja,Surguja,2009,2023,15,176
+Chhattisgarh,uttarbastarkanker,Uttar Bastar Kanker,2023,2023,1,177
+Chhattisgarh,vijayapura,Bijapur,2011,2023,13,178
+DNH & DD,dadranagarhaveli,D & N Haveli,2009,2023,15,179
+DNH & DD,daman,Daman,2009,2023,15,180
+DNH & DD,diu,Diu,2009,2023,15,181
+Delhi,delhi,Delhi,2009,2023,15,182
+Goa,northgoa,North Goa,2009,2023,15,183
+Goa,southgoa,South Goa,2009,2023,15,184
+Gujarat,ahmedabad,Ahmedabad,2009,2023,13,185
+Gujarat,amreli,Amreli,2009,2023,13,186
+Gujarat,anand,Anand,2009,2023,13,187
+Gujarat,arvalli,Arvalli,2014,2023,8,188
+Gujarat,banaskantha,Banas Kantha,2009,2023,13,189
+Gujarat,bharuch,Bharuch,2009,2023,13,190
+Gujarat,bhavnagar,Bhavnagar,2009,2023,13,191
+Gujarat,botad,Botad,2014,2023,8,192
+Gujarat,chhotaudaipur,Chhota Udaipur,2014,2023,8,193
+Gujarat,dahod,Dohad,2009,2023,13,194
+Gujarat,dang,The Dangs,2009,2023,12,195
+Gujarat,devbhumidwarka,Devbhumi Dwarka,2014,2023,8,196
+Gujarat,gandhinagar,Gandhinagar,2009,2023,13,197
+Gujarat,girsomnath,Gir Somnath,2014,2023,8,198
+Gujarat,jamnagar,Jamnagar,2009,2023,13,199
+Gujarat,junagadh,Junagadh,2009,2023,13,200
+Gujarat,kachchh,Kachchh,2011,2023,11,201
+Gujarat,kheda,Kheda,2009,2023,13,202
+Gujarat,kutch,Kutch,2009,2010,2,203
+Gujarat,mahisagar,Mahisagar,2014,2023,8,204
+Gujarat,mehsana,Mahesana,2009,2023,13,205
+Gujarat,morbi,Morbi,2014,2023,8,206
+Gujarat,narmada,Narmada,2009,2023,13,207
+Gujarat,navsari,Navsari,2009,2023,13,208
+Gujarat,panchmahal,Panch Mahals,2009,2023,13,209
+Gujarat,patan,Patan,2009,2023,13,210
+Gujarat,porbandar,Porbandar,2009,2023,13,211
+Gujarat,rajkot,Rajkot,2009,2023,13,212
+Gujarat,sabarkantha,Sabar Kantha,2009,2023,13,213
+Gujarat,surat,Surat,2009,2023,13,214
+Gujarat,surendranagar,Surendranagar,2009,2023,13,215
+Gujarat,tapi,Tapi,2011,2023,11,216
+Gujarat,vadodara,Vadodara,2009,2023,13,217
+Gujarat,valsad,Valsad,2009,2023,13,218
+Haryana,ambala,Ambala,2009,2023,15,219
+Haryana,bhiwani,Bhiwani,2009,2023,15,220
+Haryana,charkhidadri,Charkhi Dadri,2020,2023,4,221
+Haryana,faridabad,Faridabad,2009,2023,15,222
+Haryana,fatehabad,Fatehabad,2009,2023,15,223
+Haryana,gurugram,Gurugram,2009,2023,15,224
+Haryana,hisar,Hisar,2009,2023,15,225
+Haryana,jhajjar,Jhajjar,2009,2023,15,226
+Haryana,jind,Jind,2009,2023,14,227
+Haryana,kaithal,Kaithal,2009,2023,15,228
+Haryana,karnal,Karnal,2009,2023,15,229
+Haryana,kurukshetra,Kurukshetra,2009,2023,15,230
+Haryana,mahendragarh,Mahendragarh,2016,2023,8,231
+Haryana,mohindergarh,Mohindergarh,2013,2015,3,232
+Haryana,narnaul,Narnaul (M.Garh),2009,2012,4,233
+Haryana,nuh,Nuh (Mewat),2009,2023,15,234
+Haryana,palwal,Palwal,2009,2023,15,235
+Haryana,panchkula,Panchkula,2009,2023,15,236
+Haryana,panipat,Panipat,2009,2023,15,237
+Haryana,rewari,Rewari,2009,2023,15,238
+Haryana,rohtak,Rohtak,2009,2023,15,239
+Haryana,sirsa,Sirsa,2009,2023,15,240
+Haryana,sonepat,Sonepat,2013,2015,3,241
+Haryana,sonipat,Sonipat,2009,2023,12,242
+Haryana,wind,Wind,2017,2017,1,243
+Haryana,yamunanagar,Yamunanagar,2009,2023,15,244
+Himachal Pradesh,bilaspur,Bilaspur,2009,2023,15,245
+Himachal Pradesh,chamba,Chamba,2009,2023,15,246
+Himachal Pradesh,hamirpur,Hamirpur,2009,2023,15,247
+Himachal Pradesh,kangra,Kangra,2009,2023,15,248
+Himachal Pradesh,kinnaur,Kinnaur,2009,2023,13,249
+Himachal Pradesh,kullu,Kullu,2009,2023,15,250
+Himachal Pradesh,lahaulandspiti,Lahaul & Spiti,2009,2023,13,251
+Himachal Pradesh,mandi,Mandi,2009,2023,15,252
+Himachal Pradesh,shimla,Shimla,2009,2023,15,253
+Himachal Pradesh,sirmaur,Sirmaur,2009,2023,12,254
+Himachal Pradesh,sirmour,Sirmour,2013,2015,3,255
+Himachal Pradesh,solan,Solan,2009,2023,15,256
+Himachal Pradesh,una,Una,2009,2023,15,257
+Jammu & Kashmir,anantnag,Anantnag,2009,2023,14,258
+Jammu & Kashmir,bandipora,Bandipora,2009,2023,14,259
+Jammu & Kashmir,baramulla,Baramulla,2009,2023,14,260
+Jammu & Kashmir,budgam,Budgam,2009,2023,14,261
+Jammu & Kashmir,doda,Doda,2009,2023,14,262
+Jammu & Kashmir,ganderbal,Ganderbal,2009,2023,14,263
+Jammu & Kashmir,jammu,Jammu,2009,2023,14,264
+Jammu & Kashmir,kargil,Kargil,2009,2019,10,265
+Jammu & Kashmir,kathua,Kathua,2009,2023,14,266
+Jammu & Kashmir,kishtwar,Kishtwar,2009,2023,14,267
+Jammu & Kashmir,kulgam,Kulgam,2009,2023,14,268
+Jammu & Kashmir,kupwara,Kupwara,2009,2023,14,269
+Jammu & Kashmir,leh,Leh (Ladakh),2009,2019,10,270
+Jammu & Kashmir,poonch,Poonch,2009,2023,14,271
+Jammu & Kashmir,pulwama,Pulwama,2009,2023,14,272
+Jammu & Kashmir,rajauri,Rajauri,2009,2011,3,273
+Jammu & Kashmir,rajouri,Rajouri,2013,2023,11,274
+Jammu & Kashmir,ramban,Ramban,2009,2023,14,275
+Jammu & Kashmir,reasi,Reasi,2009,2023,14,276
+Jammu & Kashmir,samba,Samba,2009,2023,14,277
+Jammu & Kashmir,shopian,Shopian,2009,2023,14,278
+Jammu & Kashmir,srinagar,Srinagar,2009,2023,14,279
+Jammu & Kashmir,udhampur,Udhampur,2009,2023,14,280
+Jharkhand,bokaro,Bokaro,2009,2023,14,281
+Jharkhand,chatra,Chatra,2009,2023,14,282
+Jharkhand,deoghar,Deoghar,2009,2023,14,283
+Jharkhand,dhanbad,Dhanbad,2009,2023,14,284
+Jharkhand,dumka,Dumka,2009,2023,14,285
+Jharkhand,eastsinghbhum,E. Singhbhum,2009,2023,14,286
+Jharkhand,garhwa,Garhwa,2009,2023,14,287
+Jharkhand,giridih,Giridih,2009,2023,14,288
+Jharkhand,godda,Godda,2009,2023,13,289
+Jharkhand,gumla,Gumla,2009,2023,14,290
+Jharkhand,hazaribag,Hazaribag,2009,2023,14,291
+Jharkhand,jamtara,Jamtara,2009,2023,14,292
+Jharkhand,khunti,Khunti,2009,2023,14,293
+Jharkhand,kodarma,Kodarma,2009,2013,4,294
+Jharkhand,koderma,Koderma,2014,2023,10,295
+Jharkhand,latehar,Latehar,2009,2023,14,296
+Jharkhand,lohardaga,Lohardaga,2009,2023,14,297
+Jharkhand,pakur,Pakur,2009,2023,13,298
+Jharkhand,palamu,Palamu,2009,2023,14,299
+Jharkhand,ramgarh,Ramgarh,2009,2023,14,300
+Jharkhand,ranchi,Ranchi,2009,2023,14,301
+Jharkhand,sahibganj,Sahebganj,2009,2023,14,302
+Jharkhand,saraikelakharsawan,Saraikela-Kharsawan,2009,2023,14,303
+Jharkhand,simdega,Simdega,2009,2023,14,304
+Jharkhand,westsinghbhum,W. Singhbhum,2009,2023,14,305
+Karnataka,bagalkote,Bagalkote,2009,2023,15,306
+Karnataka,ballari,Bellary,2009,2023,15,307
+Karnataka,belagavi,Belgaum (Belagavi),2009,2023,15,308
+Karnataka,bengalururural,Bangalore Rural,2009,2023,15,309
+Karnataka,bengaluruurban,Bangalore Urban,2009,2023,15,310
+Karnataka,bidar,Bidar,2009,2023,15,311
+Karnataka,chamarajanagar,Chamarajanagar,2009,2023,15,312
+Karnataka,chikkaballapura,Chikballapur,2009,2023,15,313
+Karnataka,chikkamagaluru,Chikmagalur,2009,2023,15,314
+Karnataka,chitradurga,Chitradurga,2009,2023,15,315
+Karnataka,dakshinakannada,Dakshina Kannada,2009,2023,15,316
+Karnataka,davanagere,Davanagere,2009,2023,15,317
+Karnataka,dharwad,Dharwad,2009,2023,15,318
+Karnataka,gadag,Gadag,2009,2023,15,319
+Karnataka,hassan,Hassan,2009,2023,15,320
+Karnataka,haveri,Haveri,2009,2023,15,321
+Karnataka,kalaburagi,Gulbarga (Kalaburagi),2009,2023,15,322
+Karnataka,kodagu,Kodagu,2009,2023,15,323
+Karnataka,kolar,Kolar,2009,2023,15,324
+Karnataka,koppal,Koppal,2009,2023,15,325
+Karnataka,mandya,Mandya,2009,2023,15,326
+Karnataka,mysuru,Mysore,2009,2023,15,327
+Karnataka,raichur,Raichur,2009,2023,15,328
+Karnataka,ramanagar,Ramanagar,2009,2023,15,329
+Karnataka,shivamogga,Shimoga,2009,2023,15,330
+Karnataka,tumakuru,Tumkur,2009,2023,15,331
+Karnataka,udupi,Udupi,2009,2023,15,332
+Karnataka,uttarakannada,Uttara Kannada,2009,2023,15,333
+Karnataka,vijayanagara,Vijayanagara,2022,2023,2,334
+Karnataka,vijayapura,Bijapur (Vijayapura),2009,2023,15,335
+Karnataka,yadgir,Yadgir,2010,2023,14,336
+Kerala,alappuzha,Alappuzha,2009,2023,15,337
+Kerala,ernakulam,Eranakulam,2009,2023,15,338
+Kerala,idukki,Idukki,2009,2023,15,339
+Kerala,kannoor,Kannoor,2011,2019,9,340
+Kerala,kannur,Kannur,2009,2023,6,341
+Kerala,kasaragod,Kasaragod,2009,2023,15,342
+Kerala,kollam,Kollam,2009,2023,15,343
+Kerala,kottayam,Kottayam,2009,2023,15,344
+Kerala,kozhikode,Kozhikkode,2009,2023,15,345
+Kerala,malappuram,Malappuram,2009,2023,15,346
+Kerala,palakkad,Palakkad,2009,2023,15,347
+Kerala,pathanamthitta,Pathanamthitta,2009,2023,15,348
+Kerala,thiruvananthapuram,Thiruvananthapuram,2009,2023,15,349
+Kerala,thrissur,Thrissur,2009,2023,15,350
+Kerala,wayanad,Wayanad,2009,2023,15,351
+Ladakh,kargil,Kargil,2020,2023,4,352
+Ladakh,leh,Leh,2020,2023,4,353
+Lakshadweep,lakshadweep,Lakshadweep,2011,2023,11,354
+Madhya Pradesh,aagar,Aagar (Malwa),2014,2022,9,355
+Madhya Pradesh,agarmalwa,Agar-Malwa,2023,2023,1,356
+Madhya Pradesh,alirajpur,Alirajpur,2011,2023,12,357
+Madhya Pradesh,annuppur,Anuppur,2012,2023,12,358
+Madhya Pradesh,anooppur,Anooppur,2009,2011,3,359
+Madhya Pradesh,ashoknagar,Ashoknagar,2009,2023,15,360
+Madhya Pradesh,balaghat,Balaghat,2009,2023,15,361
+Madhya Pradesh,barwani,Barwani,2009,2023,14,362
+Madhya Pradesh,betul,Betul,2009,2023,15,363
+Madhya Pradesh,bhind,Bhind,2009,2023,15,364
+Madhya Pradesh,bhopal,Bhopal,2009,2023,15,365
+Madhya Pradesh,burhanpur,Burhanpur,2009,2023,15,366
+Madhya Pradesh,chhatarpur,Chhatarpur,2009,2023,15,367
+Madhya Pradesh,chhindwara,Chhindwara,2009,2023,15,368
+Madhya Pradesh,damoh,Damoh,2009,2023,15,369
+Madhya Pradesh,datia,Datia,2009,2023,15,370
+Madhya Pradesh,dewas,Dewas,2009,2023,15,371
+Madhya Pradesh,dhar,Dhar,2009,2023,15,372
+Madhya Pradesh,dindore,Dindore,2013,2016,4,373
+Madhya Pradesh,dindori,Dindori,2009,2023,11,374
+Madhya Pradesh,guna,Guna,2009,2023,15,375
+Madhya Pradesh,gwalior,Gwalior,2009,2023,15,376
+Madhya Pradesh,harda,Harda,2009,2023,15,377
+Madhya Pradesh,indore,Indore,2009,2023,15,378
+Madhya Pradesh,jabalpur,Jabalpur,2009,2023,15,379
+Madhya Pradesh,jhabua,Jhabua,2009,2023,15,380
+Madhya Pradesh,katni,Katni,2009,2023,15,381
+Madhya Pradesh,khandwa,East Nimar,2009,2023,14,382
+Madhya Pradesh,khargone,West Nimar,2009,2023,15,383
+Madhya Pradesh,mandla,Mandla,2009,2023,14,384
+Madhya Pradesh,mandsaur,Mandsaur,2009,2023,15,385
+Madhya Pradesh,morena,Morena,2009,2023,15,386
+Madhya Pradesh,narmadapuram,Narmadapuram,2009,2023,15,387
+Madhya Pradesh,narsinghpur,Narsimhapur,2009,2023,15,388
+Madhya Pradesh,neemuch,Neemuch,2009,2023,15,389
+Madhya Pradesh,niwadi,Niwadi,2022,2022,1,390
+Madhya Pradesh,niwari,Niwari,2023,2023,1,391
+Madhya Pradesh,panna,Panna,2009,2023,15,392
+Madhya Pradesh,raisen,Raisen,2009,2023,15,393
+Madhya Pradesh,rajgarh,Rajgarh,2009,2023,15,394
+Madhya Pradesh,ratlam,Ratlam,2009,2023,15,395
+Madhya Pradesh,rewa,Rewa,2009,2023,15,396
+Madhya Pradesh,sagar,Sagar,2009,2023,15,397
+Madhya Pradesh,satna,Satna,2009,2023,15,398
+Madhya Pradesh,sehore,Sehore,2009,2023,15,399
+Madhya Pradesh,seoni,Seoni,2009,2023,15,400
+Madhya Pradesh,shahdol,Shahdol,2009,2023,15,401
+Madhya Pradesh,shajapur,Shajapur,2009,2023,15,402
+Madhya Pradesh,sheopur,Sheopur,2009,2023,15,403
+Madhya Pradesh,shivpuri,Shivpuri,2009,2023,15,404
+Madhya Pradesh,sidhi,Sidhi,2009,2023,15,405
+Madhya Pradesh,singrauli,Singrauli,2023,2023,1,406
+Madhya Pradesh,singroli,Singroli,2010,2022,13,407
+Madhya Pradesh,tikamgarh,Tikamgarh,2009,2023,15,408
+Madhya Pradesh,ujjain,Ujjain,2009,2023,15,409
+Madhya Pradesh,umariya,Umaria,2009,2023,15,410
+Madhya Pradesh,vidisha,Vidisha,2009,2023,14,411
+Maharashtra,ahmednagar,Ahmadnagar,2009,2023,15,412
+Maharashtra,akola,Akola,2009,2023,15,413
+Maharashtra,amravati,Amrawati,2009,2023,15,414
+Maharashtra,aurangabad,Aurangabad,2009,2022,14,415
+Maharashtra,beed,Beed,2009,2023,15,416
+Maharashtra,bhandara,Bhandara,2009,2023,15,417
+Maharashtra,buldhana,Buldhana,2009,2023,15,418
+Maharashtra,chandrapur,Chandrapur,2009,2023,15,419
+Maharashtra,chhatrapatisambhajinagar,Chhatrapati Sambhaji Nagar,2023,2023,1,420
+Maharashtra,dharashiv,Dharashiv,2023,2023,1,421
+Maharashtra,dhule,Dhule,2009,2023,15,422
+Maharashtra,gadchiroli,Gadchiroli,2009,2023,15,423
+Maharashtra,gondia,Gondia,2009,2023,15,424
+Maharashtra,hingoli,Hingoli,2009,2023,15,425
+Maharashtra,jalgaon,Jalgaon,2009,2023,15,426
+Maharashtra,jalna,Jalana,2009,2023,15,427
+Maharashtra,kolhapur,Kolhapur,2009,2023,15,428
+Maharashtra,latur,Latur,2009,2023,15,429
+Maharashtra,mumbai,Mumbai,2011,2023,12,430
+Maharashtra,nagpur,Nagpur,2009,2023,15,431
+Maharashtra,nanded,Nanded,2009,2023,15,432
+Maharashtra,nandurbar,Nandurbar,2009,2023,15,433
+Maharashtra,nashik,Nashik,2009,2023,15,434
+Maharashtra,osmanabad,Osmanabad,2009,2022,14,435
+Maharashtra,palghar,Palghar,2017,2023,7,436
+Maharashtra,parbhani,Parbhani,2009,2023,15,437
+Maharashtra,pune,Pune,2009,2023,15,438
+Maharashtra,raigad,Raigad,2009,2023,15,439
+Maharashtra,ratnagiri,Ratnagiri,2009,2023,15,440
+Maharashtra,sangli,Sangli,2009,2023,15,441
+Maharashtra,satara,Satara,2009,2023,15,442
+Maharashtra,sindhudurg,Sindhudurg,2009,2023,15,443
+Maharashtra,solapur,Solapur,2009,2023,15,444
+Maharashtra,thane,Thane,2009,2023,15,445
+Maharashtra,wardha,Wardha,2009,2023,15,446
+Maharashtra,washim,Washim,2009,2023,15,447
+Maharashtra,yavatmal,Yavatmal,2009,2023,15,448
+Manipur,bishnupur,Bishnupur,2009,2023,14,449
+Manipur,chandel,Chandel,2012,2023,9,450
+Manipur,churachandpur,Churachanpur,2009,2023,11,451
+Manipur,imphal,Imphal(West,2017,2017,1,452
+Manipur,imphaleast,Imphal(East),2009,2023,13,453
+Manipur,imphalwest,Imphal(West),2009,2023,13,454
+Manipur,jiribam,Jiribam,2019,2023,5,455
+Manipur,kakching,Kakching,2019,2023,5,456
+Manipur,kamjong,Kamjong,2019,2023,5,457
+Manipur,kangpokpi,Kangpokpi,2020,2023,4,458
+Manipur,noney,Noney,2019,2023,5,459
+Manipur,pherzawl,Pherzawl,2021,2023,3,460
+Manipur,senapati,Senapati,2009,2023,10,461
+Manipur,tamenglong,Tamenglong,2011,2023,10,462
+Manipur,tengnoupal,Tengnoupal,2022,2023,2,463
+Manipur,thoubal,Thoubal,2009,2023,14,464
+Manipur,ukhrul,Ukhrul,2009,2023,11,465
+Meghalaya,eastgarohills,East Garo Hills,2010,2023,11,466
+Meghalaya,eastjaintiahills,East Jaintia Hills,2019,2023,5,467
+Meghalaya,eastkhasihills,East Khasi Hills,2009,2023,14,468
+Meghalaya,jaintiahills,Jaintia Hills,2009,2018,9,469
+Meghalaya,northgarohills,North Garo Hills,2019,2023,5,470
+Meghalaya,ribhoi,Ri Bhoi District,2009,2023,14,471
+Meghalaya,southgarohills,South Garo Hills,2009,2023,12,472
+Meghalaya,southwestgarohills,South West Garo Hills,2019,2023,5,473
+Meghalaya,southwestkhasihills,South West Khasi Hills,2019,2023,5,474
+Meghalaya,westgarohills,West Garo Hills,2009,2023,14,475
+Meghalaya,westjaintiahills,West Jaintia Hills,2019,2023,4,476
+Meghalaya,westkhasihills,West Khasi Hills,2010,2023,12,477
+Mizoram,aizawl,Aizawl,2009,2023,15,478
+Mizoram,champhai,Champhai,2009,2023,15,479
+Mizoram,chhimtuipui,Chhimtuipui (Saiha),2009,2012,4,480
+Mizoram,hnahthial,Hnahthial,2020,2023,4,481
+Mizoram,khawzawl,Khawzawl,2020,2023,4,482
+Mizoram,kolasib,Kolasib,2009,2023,15,483
+Mizoram,lawngtlai,Lawngtlai,2010,2023,14,484
+Mizoram,lunglei,Lunglei,2009,2023,15,485
+Mizoram,mamit,Mamit,2009,2023,15,486
+Mizoram,saiha,Saiha,2013,2019,7,487
+Mizoram,saitual,Saitual,2020,2023,4,488
+Mizoram,serchhip,Serchhip,2009,2023,15,489
+Mizoram,siaha,Siaha,2020,2023,4,490
+Nagaland,dimapur,Dimapur,2009,2023,15,491
+Nagaland,kiphire,Kiphire,2009,2023,15,492
+Nagaland,kohima,Kohima,2009,2023,15,493
+Nagaland,longleng,Longleng,2009,2023,15,494
+Nagaland,mokokchung,Mokokchung,2009,2023,15,495
+Nagaland,mon,Mon,2009,2023,15,496
+Nagaland,peren,Peren,2009,2023,15,497
+Nagaland,phek,Phek,2009,2023,15,498
+Nagaland,tuensang,Tuensang,2009,2023,15,499
+Nagaland,wokha,Wokha,2009,2023,15,500
+Nagaland,zunheboto,Zunheboto,2009,2023,15,501
+Odisha,angul,Anugul,2009,2023,15,502
+Odisha,balasore,Balasore,2012,2023,12,503
+Odisha,baleshwar,Baleshwar (Balasore),2009,2011,3,504
+Odisha,bargarh,Baragarh,2009,2023,15,505
+Odisha,bhadrak,Bhadrak,2009,2023,15,506
+Odisha,bolangir,Bolangir,2009,2023,15,507
+Odisha,boudh,Boudh,2009,2023,15,508
+Odisha,cuttack,Cuttack,2009,2023,15,509
+Odisha,deogarh,Deogarh,2009,2023,15,510
+Odisha,dhenkanal,Dhenkanal,2009,2023,15,511
+Odisha,gajapati,Gajapati,2009,2023,15,512
+Odisha,ganjam,Ganjam,2009,2023,15,513
+Odisha,jagatsinghpur,Jagatsinghpur,2009,2023,15,514
+Odisha,jajpur,Jajpur,2009,2023,15,515
+Odisha,jharsuguda,Jharsuguda,2009,2023,15,516
+Odisha,kalahandi,Kalahandi,2009,2023,15,517
+Odisha,kandhamal,Kandhamal,2009,2023,15,518
+Odisha,kendrapara,Kendrapara,2009,2023,15,519
+Odisha,keonjhar,Keonjhar,2009,2023,15,520
+Odisha,khurda,Khurda,2009,2023,15,521
+Odisha,koraput,Koraput,2009,2023,15,522
+Odisha,malkangiri,Malkangiri,2009,2023,15,523
+Odisha,mayurbhanj,Mayurbhanj,2009,2023,15,524
+Odisha,nabarangpur,Nabarangpur,2009,2023,15,525
+Odisha,nayagarh,Nayagarh,2009,2023,15,526
+Odisha,nuapada,Nuapada,2009,2023,14,527
+Odisha,nuapara,Nuapara,2013,2013,1,528
+Odisha,puri,Puri,2009,2023,15,529
+Odisha,rayagada,Rayagada,2009,2023,15,530
+Odisha,sambalpur,Sambalpur,2009,2023,15,531
+Odisha,sonapur,Sonapur(Subarnapur),2009,2011,3,532
+Odisha,subarnapur,Subarnapur,2012,2023,12,533
+Odisha,sundergarh,Sundargarh,2009,2023,15,534
+Puducherry,karaikal,Karaikal,2009,2023,15,535
+Puducherry,mahe,Mahe,2009,2023,15,536
+Puducherry,puducherry,Puducherry,2009,2023,15,537
+Puducherry,yanam,Yanam,2009,2023,15,538
+Punjab,amritsar,Amritsar,2009,2023,15,539
+Punjab,barnala,Barnala,2009,2023,15,540
+Punjab,bathinda,Bathinda,2009,2023,15,541
+Punjab,faridkot,Faridkot,2009,2023,15,542
+Punjab,fatehgarhsahib,Fatehgarh Sahib,2009,2023,15,543
+Punjab,fazilka,Fazilka,2013,2023,11,544
+Punjab,firozpur,Firozepur,2009,2023,15,545
+Punjab,gurdaspur,Gurdaspur,2009,2023,15,546
+Punjab,hoshiarpur,Hoshiarpur,2009,2023,15,547
+Punjab,jalandhar,Jalandhar,2009,2023,15,548
+Punjab,kapurthala,Kapurthala,2009,2023,15,549
+Punjab,ludhiana,Ludhiana,2009,2023,15,550
+Punjab,malerkotla,Malerkotla,2022,2023,2,551
+Punjab,mansa,Mansa,2009,2023,15,552
+Punjab,moga,Moga,2009,2023,15,553
+Punjab,muktsar,Shri Muktsar Sahib,2009,2023,15,554
+Punjab,pathankot,Pathankot,2013,2023,11,555
+Punjab,patiala,Patiala,2009,2023,15,556
+Punjab,pupnagar,Pup Nagar,2013,2013,1,557
+Punjab,ropar,Ropar (Rup Nagar),2009,2012,4,558
+Punjab,rupnagar,Rup Nagar,2014,2023,10,559
+Punjab,sahibzadaajitsinghnagar,SAS Nagar,2009,2023,15,560
+Punjab,sangrur,Sangrur,2009,2023,15,561
+Punjab,shahidbhagatsinghnagar,SBS Nagar,2009,2023,15,562
+Punjab,tarntaran,Tarn Taran,2009,2023,15,563
+Rajasthan,ajmer,Ajmer,2009,2023,15,564
+Rajasthan,alwar,Alwar,2009,2023,15,565
+Rajasthan,banswara,Banswara,2009,2023,15,566
+Rajasthan,baran,Baran,2009,2023,15,567
+Rajasthan,barmar,Barmar,2014,2018,5,568
+Rajasthan,barmer,Barmer,2009,2023,10,569
+Rajasthan,bharatpur,Bharatpur,2009,2023,15,570
+Rajasthan,bhilwara,Bhilwara,2009,2023,15,571
+Rajasthan,bikaner,Bikaner,2009,2023,15,572
+Rajasthan,bundi,Bundi,2009,2023,15,573
+Rajasthan,chittaurgarh,Chittaurgarh,2009,2013,5,574
+Rajasthan,chittorgarh,Chittorgarh,2014,2023,10,575
+Rajasthan,churu,Churu,2009,2023,15,576
+Rajasthan,dausa,Dausa,2009,2023,15,577
+Rajasthan,dhaulpur,Dhaulpur,2009,2013,5,578
+Rajasthan,dholpur,Dholpur,2014,2023,10,579
+Rajasthan,dungarpur,Dungarpur,2009,2023,15,580
+Rajasthan,ganganagar,Ganganagar,2009,2023,15,581
+Rajasthan,hanumangarh,Hanumangarh,2009,2023,15,582
+Rajasthan,jaipur,Jaipur,2009,2023,15,583
+Rajasthan,jaisalmer,Jaisalmer,2009,2023,15,584
+Rajasthan,jalore,Jalore,2009,2023,15,585
+Rajasthan,jhalawar,Jhalawar,2009,2023,15,586
+Rajasthan,jhunjhunu,Jhunjhunu,2009,2023,15,587
+Rajasthan,jodhpur,Jodhpur,2009,2023,15,588
+Rajasthan,karauli,Karauli,2009,2023,10,589
+Rajasthan,karoli,Karoli,2014,2018,5,590
+Rajasthan,kota,Kota,2009,2023,15,591
+Rajasthan,nagaur,Nagaur,2009,2023,15,592
+Rajasthan,pali,Pali,2009,2023,15,593
+Rajasthan,pratapgarh,Pratapgarh,2010,2023,14,594
+Rajasthan,rajsamand,Rajsamand,2009,2023,15,595
+Rajasthan,sawaimadhopur,Sawai Madhopur,2009,2023,15,596
+Rajasthan,sikar,Sikar,2009,2023,15,597
+Rajasthan,sirohi,Sirohi,2009,2023,15,598
+Rajasthan,tonk,Tonk,2009,2023,15,599
+Rajasthan,udaipur,Udaipur,2009,2023,15,600
+Sikkim,east,East,2009,2023,15,601
+Sikkim,north,North,2009,2023,15,602
+Sikkim,south,South,2009,2023,15,603
+Sikkim,west,West,2009,2023,15,604
+Tamil Nadu,ariyalur,Ariyalur,2009,2023,13,605
+Tamil Nadu,chengalpattu,Chengalpattu,2021,2023,3,606
+Tamil Nadu,chennai,Chennai,2009,2023,15,607
+Tamil Nadu,coimbatore,Coimbatore,2009,2023,15,608
+Tamil Nadu,cuddalore,Cuddalore,2009,2023,15,609
+Tamil Nadu,dharmapuri,Dharmapuri,2009,2023,15,610
+Tamil Nadu,dindigul,Dindigul,2009,2023,15,611
+Tamil Nadu,erode,Erode,2009,2023,15,612
+Tamil Nadu,kallakurichi,Kallakurichi,2021,2023,3,613
+Tamil Nadu,kanchipuram,Kancheepuram,2009,2023,15,614
+Tamil Nadu,kanniyakumari,Kanniyakumari,2009,2023,15,615
+Tamil Nadu,karur,Karur,2009,2023,15,616
+Tamil Nadu,krishnagiri,Krishnagiri,2011,2023,13,617
+Tamil Nadu,madurai,Madurai,2009,2023,15,618
+Tamil Nadu,mayiladuthurai,Mayiladuthurai,2022,2023,2,619
+Tamil Nadu,nagapattinam,Nagapattinam,2009,2023,15,620
+Tamil Nadu,namakkal,Namakkal,2009,2023,15,621
+Tamil Nadu,perambalur,Perambalur,2009,2023,15,622
+Tamil Nadu,pudukottai,Pudukkottai,2009,2023,15,623
+Tamil Nadu,ramanathapuram,Ramanathapuram,2009,2023,15,624
+Tamil Nadu,ranipet,Ranipet,2021,2023,3,625
+Tamil Nadu,salem,Salem,2009,2023,15,626
+Tamil Nadu,sivaganga,Sivaganga,2009,2023,15,627
+Tamil Nadu,tenkasi,Tenkasi,2021,2023,3,628
+Tamil Nadu,thanjavur,Thanjavur,2009,2023,15,629
+Tamil Nadu,theni,Theni,2009,2023,15,630
+Tamil Nadu,thenilgiris,The Nilgiris,2009,2023,15,631
+Tamil Nadu,thiruchirapalli,Tiruchirappalli,2009,2023,15,632
+Tamil Nadu,thirunelveli,Tirunelveli,2009,2023,15,633
+Tamil Nadu,thiruppur,Tiruppur,2009,2023,15,634
+Tamil Nadu,thiruvannamalai,Tiruvannamalai,2009,2023,15,635
+Tamil Nadu,thiruvarur,Thiruvarur,2009,2023,15,636
+Tamil Nadu,thoothukkudi,Thoothukkudi,2009,2023,10,637
+Tamil Nadu,tirupathur,Tirupathur,2021,2023,3,638
+Tamil Nadu,tiruvallur,Thiruvallur,2009,2023,15,639
+Tamil Nadu,tuticorin,Tuticorin,2013,2017,5,640
+Tamil Nadu,vellore,Vellore,2009,2023,15,641
+Tamil Nadu,viluppuram,Villupuram,2009,2023,15,642
+Tamil Nadu,virudhunagar,Virudhunagar,2009,2023,15,643
+Telangana,adilabad,Adilabad,2013,2023,11,644
+Telangana,asifabadkomarambeem,Asifabad - Komaram Beem,2017,2021,5,645
+Telangana,bhadradrikothagudem,Bhadradri Kothagudem,2022,2023,2,646
+Telangana,bhupalapallyjayashankar,Bhupalapally-Jayashankar,2017,2021,5,647
+Telangana,gadwal,Gadwal,2017,2021,5,648
+Telangana,hanamkonda,Hanamkonda,2022,2023,2,649
+Telangana,hyderabad,Hyderabad,2013,2023,11,650
+Telangana,jagithyal,Jagityal,2017,2023,7,651
+Telangana,jangaon,Jangaon,2022,2023,2,652
+Telangana,jangoan,Jangoan,2017,2021,5,653
+Telangana,jayashankarbhupalpally,Jayashankar Bhupalpally,2022,2023,2,654
+Telangana,jogulambagadwal,Jogulamba Gadwal,2022,2023,2,655
+Telangana,kamareddy,Kamareddy,2017,2023,7,656
+Telangana,karimnagar,Karimnagar,2013,2023,11,657
+Telangana,khammam,Khammam,2013,2023,11,658
+Telangana,kothgudembhadradri,Kothgudem- Bhadradri,2017,2021,5,659
+Telangana,kumurambheem,Kumuram Bheem,2022,2023,2,660
+Telangana,mahabubabad,Mahabubabad,2017,2023,7,661
+Telangana,mahbubnagar,Mahabubnagar,2013,2023,11,662
+Telangana,mancheriyal,Mancherial,2017,2023,7,663
+Telangana,medak,Medak,2013,2023,11,664
+Telangana,medchal,Medchal Malkajgiri,2017,2023,7,665
+Telangana,mulugu,Mulugu,2020,2023,4,666
+Telangana,nagarkurnool,Nagarkurnool,2017,2023,7,667
+Telangana,nalgonda,Nalgonda,2013,2023,11,668
+Telangana,narayanpet,Narayanpet,2020,2023,4,669
+Telangana,nirmal,Nirmal,2017,2023,7,670
+Telangana,nizamabad,Nizamabad,2013,2023,11,671
+Telangana,pedapally,Peddapally,2017,2023,7,672
+Telangana,rajannasiricilla,Rajanna Siricilla,2022,2023,2,673
+Telangana,rangareddy,Rangareddy,2013,2023,6,674
+Telangana,sangareddy,Sangareddy,2017,2023,7,675
+Telangana,shamshabadrangareddy,Shamshabad Rangareddy,2017,2021,5,676
+Telangana,siddipet,Siddipet,2017,2023,7,677
+Telangana,siricilla,Siricilla,2017,2021,5,678
+Telangana,suryapet,Suryapet,2017,2023,7,679
+Telangana,vikarabad,Vikarabad,2017,2023,7,680
+Telangana,wanaparthy,Wanaparthy,2017,2023,7,681
+Telangana,warangal,Warangal,2013,2023,6,682
+Telangana,warangalrural,Warangal Rural,2017,2021,5,683
+Telangana,warangalurban,Warangal Urban (Hanamkonda),2017,2021,5,684
+Telangana,yadadribhuvanagiri,Yadadri Bhuvanagiri,2022,2023,2,685
+Telangana,yadagiri,Yadagiri (Bhongiri),2017,2021,5,686
+Tripura,dhalai,Dhalai,2010,2023,13,687
+Tripura,gomati,Gomati,2012,2023,11,688
+Tripura,khowai,Khowai,2012,2023,11,689
+Tripura,northtripura,North Tripura,2010,2023,12,690
+Tripura,sepahijala,Sepahijala,2015,2023,9,691
+Tripura,shipahijala,Shipahijala,2012,2014,2,692
+Tripura,southtripura,South Tripura,2010,2023,13,693
+Tripura,unakoti,Unakoti,2016,2023,8,694
+Tripura,unakuti,Unakuti,2015,2015,1,695
+Tripura,unokuti,Unokuti,2012,2014,2,696
+Tripura,westtripura,West Tripura,2010,2023,13,697
+Uttar Pradesh,agra,Agra,2013,2023,11,698
+Uttar Pradesh,aligarh,Aligarh,2013,2023,11,699
+Uttar Pradesh,ambedkarnagar,Ambedkarnagar,2013,2023,11,700
+Uttar Pradesh,amethi,Amethi,2014,2023,10,701
+Uttar Pradesh,amroha,Amroha,2013,2023,11,702
+Uttar Pradesh,auraiya,Auraiya,2013,2023,11,703
+Uttar Pradesh,ayodhya,Ayodhya (Faizabad),2013,2023,11,704
+Uttar Pradesh,azamgarh,Azamgarh,2013,2023,11,705
+Uttar Pradesh,badaun,Badaun,2013,2023,11,706
+Uttar Pradesh,bagpat,Baghpat,2013,2023,11,707
+Uttar Pradesh,bahraich,Bahraich,2013,2023,10,708
+Uttar Pradesh,ballia,Ballia,2013,2023,11,709
+Uttar Pradesh,balrampur,Balrampur,2013,2023,11,710
+Uttar Pradesh,banda,Banda,2013,2023,11,711
+Uttar Pradesh,barabanki,Barabanki,2013,2023,11,712
+Uttar Pradesh,bareilly,Bareilly,2013,2023,11,713
+Uttar Pradesh,basti,Basti,2013,2023,11,714
+Uttar Pradesh,bhadohi,Sant Ravidas Nagar,2013,2023,11,715
+Uttar Pradesh,bijnor,Bijnor,2013,2023,11,716
+Uttar Pradesh,bulandshahr,Bulandshahar,2013,2023,11,717
+Uttar Pradesh,chandauli,Chandauli,2013,2023,10,718
+Uttar Pradesh,chitrakoot,Chitrakoot,2013,2023,11,719
+Uttar Pradesh,deoria,Deoria,2013,2023,11,720
+Uttar Pradesh,etah,Etah,2013,2023,11,721
+Uttar Pradesh,etawah,Etawah,2013,2023,11,722
+Uttar Pradesh,farrukhabad,Farrukhabad,2013,2023,11,723
+Uttar Pradesh,fatehpur,Fatehpur,2013,2023,11,724
+Uttar Pradesh,firozabad,Firozabad,2013,2023,11,725
+Uttar Pradesh,gautambuddhanagar,Gautambudhnagar,2013,2023,11,726
+Uttar Pradesh,ghaziabad,Ghaziabad,2014,2023,10,727
+Uttar Pradesh,ghazipur,Ghazipur,2013,2023,11,728
+Uttar Pradesh,gonda,Gonda,2013,2023,11,729
+Uttar Pradesh,gorakhpur,Gorakhpur,2013,2023,11,730
+Uttar Pradesh,hamirpur,Hamirpur,2013,2023,11,731
+Uttar Pradesh,hapur,Hapur,2014,2023,9,732
+Uttar Pradesh,hardoi,Hardoi,2013,2023,10,733
+Uttar Pradesh,hathras,Hathras,2013,2023,11,734
+Uttar Pradesh,jalaun,Jalaun,2013,2023,11,735
+Uttar Pradesh,jaunpur,Jaunpur,2013,2023,11,736
+Uttar Pradesh,jhansi,Jhansi,2013,2023,11,737
+Uttar Pradesh,kannauj,Kannauj,2013,2023,11,738
+Uttar Pradesh,kanpurdehat,Kanpur (Dehat),2013,2023,11,739
+Uttar Pradesh,kanpurnagar,Kanpur (Nagar),2013,2023,10,740
+Uttar Pradesh,kasganj,Kasganj,2013,2023,11,741
+Uttar Pradesh,kaushambi,Kaushambi,2013,2023,11,742
+Uttar Pradesh,kheri,Lakhmipur-Kheri,2019,2023,5,743
+Uttar Pradesh,kushinagar,Kushinagar,2013,2023,11,744
+Uttar Pradesh,lakhmipurkeri,Lakhmipur-Keri,2013,2018,6,745
+Uttar Pradesh,lalitpur,Lalitpur,2013,2023,11,746
+Uttar Pradesh,lucknow,Lucknow,2013,2023,11,747
+Uttar Pradesh,maharajganj,Maharajganj,2013,2023,11,748
+Uttar Pradesh,mahoba,Mahoba,2013,2023,10,749
+Uttar Pradesh,mainpuri,Mainpuri,2013,2023,11,750
+Uttar Pradesh,mathura,Mathura,2013,2023,11,751
+Uttar Pradesh,mau,Mau,2013,2023,11,752
+Uttar Pradesh,meerut,Meerut,2013,2023,11,753
+Uttar Pradesh,mirzapur,Mirzapur,2013,2023,11,754
+Uttar Pradesh,moradabad,Moradabad,2013,2023,11,755
+Uttar Pradesh,muzaffarnagar,Muzaffarnagar,2013,2023,11,756
+Uttar Pradesh,pilibhit,Pilibhit,2013,2023,11,757
+Uttar Pradesh,pratapgarh,Pratapgarh,2013,2023,11,758
+Uttar Pradesh,prayagraj,Prayagraj (Allahabad),2013,2023,11,759
+Uttar Pradesh,raebareli,Raibareilly,2013,2023,11,760
+Uttar Pradesh,rampur,Rampur,2013,2023,11,761
+Uttar Pradesh,saharanpur,Saharanpur,2013,2023,11,762
+Uttar Pradesh,sambhal,Sambhal,2014,2023,9,763
+Uttar Pradesh,santkabirnagar,Sant Kabir Nagar,2013,2023,11,764
+Uttar Pradesh,shahjahanpur,Shajhanpur,2013,2023,11,765
+Uttar Pradesh,shamli,Shamli,2014,2023,9,766
+Uttar Pradesh,shirawasti,Shirawasti,2013,2015,3,767
+Uttar Pradesh,shravasti,Shrawasti,2016,2023,8,768
+Uttar Pradesh,siddharthnagar,Sidharth Nagar,2013,2023,11,769
+Uttar Pradesh,sitapur,Sitapur,2013,2023,11,770
+Uttar Pradesh,sonbhadra,Sonbhadra,2013,2023,11,771
+Uttar Pradesh,sultanpur,Sultanpur,2013,2023,11,772
+Uttar Pradesh,unnao,Unnao,2013,2023,10,773
+Uttar Pradesh,varanasi,Varanasi,2013,2023,11,774
+Uttarakhand,almora,Almora,2009,2023,15,775
+Uttarakhand,bageshwar,Bageshwar,2009,2023,15,776
+Uttarakhand,chamoli,Chamoli,2009,2023,15,777
+Uttarakhand,champawat,Champawat,2009,2023,15,778
+Uttarakhand,dehradun,Dehradun,2009,2023,15,779
+Uttarakhand,haridwar,Haridwar,2009,2023,15,780
+Uttarakhand,nainital,Nainital,2009,2023,15,781
+Uttarakhand,pauri,Pauri Garhwal,2009,2023,15,782
+Uttarakhand,pithoragarh,Pithoragarh,2009,2023,15,783
+Uttarakhand,rudraprayag,Rudraprayag,2009,2023,15,784
+Uttarakhand,tehri,Tehri Garhwal,2009,2023,15,785
+Uttarakhand,udhamsinghnagar,U.S. Nagar,2009,2023,15,786
+Uttarakhand,uttarkashi,Uttarkashi,2009,2023,15,787
+West Bengal,alipurduar,Alipurduar,2016,2023,8,788
+West Bengal,bankura,Bankura,2009,2023,15,789
+West Bengal,bardhaman,Barddhaman,2009,2016,8,790
+West Bengal,birbhum,Birbhum,2009,2023,15,791
+West Bengal,coochbehar,Koch Bihar,2009,2023,15,792
+West Bengal,dakshindinajpur,Dakshin Dinajpur,2009,2023,15,793
+West Bengal,darjeeling,Darjiling,2009,2023,15,794
+West Bengal,eastbardhaman,Purba Bardhaman,2017,2023,7,795
+West Bengal,eastmedinipur,Purba Medinipur,2009,2023,15,796
+West Bengal,hooghly,Hooghly,2009,2023,15,797
+West Bengal,howrah,Howrah,2009,2023,15,798
+West Bengal,jalpaiguri,Jalpaiguri,2009,2023,15,799
+West Bengal,jhargram,Jhargram,2017,2023,7,800
+West Bengal,kalimpong,Kalimpong,2017,2023,7,801
+West Bengal,kolkata,Kolkata,2009,2023,11,802
+West Bengal,malda,Maldah,2009,2023,15,803
+West Bengal,murshidabad,Murshidabad,2009,2023,15,804
+West Bengal,nadia,Nadia,2009,2023,15,805
+West Bengal,northparganas,North 24 Parganas,2009,2023,14,806
+West Bengal,purulia,Puruliya,2009,2023,14,807
+West Bengal,southparganas,South 24 Parganas,2009,2023,14,808
+West Bengal,uttardinajpur,Uttar Dinajpur,2009,2023,15,809
+West Bengal,westbardhaman,Paschim Bardhaman,2017,2023,7,810
+West Bengal,westmedinipur,Paschim Medinipur,2009,2023,15,811

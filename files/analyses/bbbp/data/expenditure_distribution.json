@@ -1,0 +1,112 @@
+{
+ "released": {
+  "n": 395,
+  "total_crore": 248.7,
+  "mean_lakh": 63.0,
+  "median_lakh": 57.4,
+  "p25": 36.3,
+  "p75": 83.9,
+  "p90": 113.0,
+  "max": 180.0,
+  "share_zero": 0.013,
+  "share_under_25": 0.089,
+  "top10_share": 0.215,
+  "top20_share": 0.371,
+  "bottom50_share": 0.281,
+  "gini": 0.306
+ },
+ "utilized": {
+  "n": 395,
+  "total_crore": 189.8,
+  "mean_lakh": 48.1,
+  "median_lakh": 41.2,
+  "p25": 21.8,
+  "p75": 68.0,
+  "p90": 99.5,
+  "max": 180.0,
+  "share_zero": 0.02,
+  "share_under_25": 0.284,
+  "top10_share": 0.251,
+  "top20_share": 0.425,
+  "bottom50_share": 0.219,
+  "gini": 0.394
+ },
+ "utilisation_share": {
+  "median": 0.74,
+  "share_under_half": 0.231,
+  "share_over_100": 0.156,
+  "share_full_90plus": 0.3
+ },
+ "by_year": {
+  "2018_19": {
+   "released_crore": 79.3,
+   "utilized_crore": 40.1,
+   "share_zero_utilised": 0.218,
+   "median_utilised_lakh": 6.4,
+   "median_released_lakh": 25.0
+  },
+  "2019_20": {
+   "released_crore": 59.3,
+   "utilized_crore": 73.7,
+   "share_zero_utilised": 0.053,
+   "median_utilised_lakh": 16.7,
+   "median_released_lakh": 10.7
+  },
+  "2020_21": {
+   "released_crore": 53.0,
+   "utilized_crore": 54.5,
+   "share_zero_utilised": 0.286,
+   "median_utilised_lakh": 12.5,
+   "median_released_lakh": 12.8
+  },
+  "2021_22": {
+   "released_crore": 57.1,
+   "utilized_crore": 21.5,
+   "share_zero_utilised": 0.582,
+   "median_utilised_lakh": 0.0,
+   "median_released_lakh": 17.2
+  }
+ },
+ "by_group": {
+  "Media-only (2018)": {
+   "n": 3,
+   "rel_mean": 46.9,
+   "ut_mean": 20.89,
+   "rel_sum": 140.69,
+   "ut_sum": 62.68,
+   "util_ratio": 0.45
+  },
+  "Multi-sectoral (2018)": {
+   "n": 227,
+   "rel_mean": 66.24,
+   "ut_mean": 45.64,
+   "rel_sum": 15037.41,
+   "ut_sum": 10360.94,
+   "util_ratio": 0.69
+  },
+  "Not listed": {
+   "n": 14,
+   "rel_mean": 63.0,
+   "ut_mean": 47.19,
+   "rel_sum": 882.0,
+   "ut_sum": 660.64,
+   "util_ratio": 0.75
+  },
+  "Phase 1 (2015)": {
+   "n": 93,
+   "rel_mean": 59.8,
+   "ut_mean": 54.41,
+   "rel_sum": 5561.24,
+   "ut_sum": 5060.32,
+   "util_ratio": 0.91
+  },
+  "Phase 2 (2016)": {
+   "n": 58,
+   "rel_mean": 56.0,
+   "ut_mean": 48.91,
+   "rel_sum": 3247.74,
+   "ut_sum": 2836.92,
+   "util_ratio": 0.87
+  }
+ }
+}
